@@ -1,5 +1,7 @@
 # AYDA Deneme Döngüsü Paneli
 
+Canlı panel: **https://ayda-deneme-paneli.vercel.app**
+
 Instagram deneme (Trial Reel) paylaşımlarını takip eden küçük bir sistem:
 
 - Tutmayan denemeleri tespit eder (son 30 gün, 3+ gün önce paylaşılmış, 1.000 altı izlenme)
