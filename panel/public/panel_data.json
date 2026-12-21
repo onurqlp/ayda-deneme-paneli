@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T14:01:32Z",
+ "updatedAt": "2026-12-21T06:00:48Z",
  "settings": {
   "maxViews": 1000,
   "minAgeDays": 3,
@@ -8,9 +8,9 @@
   "maxNewPerRun": 20
  },
  "summary": {
-  "total": 35,
+  "total": 69,
   "tuttu": 0,
-  "kuyrukta": 35,
+  "kuyrukta": 69,
   "bitti": 0,
   "birakildi": 0
  },
@@ -329,7 +329,7 @@
    "headline": "Yeni komşusunu otel görevlisi sanınca işler biraz karışıyor! 😂🧳",
    "status": "kuyrukta",
    "attemptCount": 2,
-   "firstViews": 195,
+   "firstViews": 196,
    "lastViews": null,
    "dueAt": "2027-01-21T07:56:00.000Z",
    "lastChecked": "2026-12-19T13:44:01Z"
@@ -399,6 +399,380 @@
    "lastViews": null,
    "dueAt": "2027-02-04T07:56:00.000Z",
    "lastChecked": "2026-12-19T13:44:01Z"
+  },
+  {
+   "shortcode": "DhA198WMPnV",
+   "link": "https://www.instagram.com/reel/DhA198WMPnV/",
+   "headline": "Derin Denizde Nasıl Hayatta Kalıyorlar?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 118,
+   "lastViews": null,
+   "dueAt": "2027-03-11T07:56:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhA15fZozHA",
+   "link": "https://www.instagram.com/reel/DhA15fZozHA/",
+   "headline": "Depremde Dans Eden Taşlar!",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 115,
+   "lastViews": null,
+   "dueAt": "2027-03-16T16:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhA38nwgPFt",
+   "link": "https://www.instagram.com/reel/DhA38nwgPFt/",
+   "headline": "Sam Artık Almanca Konuşuyor!",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 176,
+   "lastViews": null,
+   "dueAt": "2027-03-17T15:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhA4Ln9ulO2",
+   "link": "https://www.instagram.com/reel/DhA4Ln9ulO2/",
+   "headline": "Hasta Olduğunu Nereden Biliyor?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 1,
+   "lastViews": null,
+   "dueAt": "2027-03-18T07:56:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhA4zXyoF5N",
+   "link": "https://www.instagram.com/reel/DhA4zXyoF5N/",
+   "headline": "Sam Hâlâ Uyuyor! 😂",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 151,
+   "lastViews": null,
+   "dueAt": "2027-03-23T16:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhA5C4pOxCW",
+   "link": "https://www.instagram.com/reel/DhA5C4pOxCW/",
+   "headline": "Sam'e Evi Gezdiriyorlar! | Almanca Dizi",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 145,
+   "lastViews": null,
+   "dueAt": "2027-03-24T15:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhA89klPBZL",
+   "link": "https://www.instagram.com/reel/DhA89klPBZL/",
+   "headline": "Ada Kütüphanede Ne Buldu?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 121,
+   "lastViews": null,
+   "dueAt": "2027-03-25T07:56:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhA-X1XRboz",
+   "link": "https://www.instagram.com/reel/DhA-X1XRboz/",
+   "headline": "Üç Bozuk Bisikletten Bir Hediye Çıkar mı?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 112,
+   "lastViews": null,
+   "dueAt": "2027-03-30T16:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhA-7ivQNW_",
+   "link": "https://www.instagram.com/reel/DhA-7ivQNW_/",
+   "headline": "New York Ne Kadar Büyük?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 118,
+   "lastViews": null,
+   "dueAt": "2027-03-31T15:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhA_SrYIVrG",
+   "link": "https://www.instagram.com/reel/DhA_SrYIVrG/",
+   "headline": "Paris'in İki Yakasının Hikâyesi",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 114,
+   "lastViews": null,
+   "dueAt": "2027-04-01T07:56:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhBASlXBQhU",
+   "link": "https://www.instagram.com/reel/DhBASlXBQhU/",
+   "headline": "Deniz Tabanında Madencilik: Neden Tartışılıyor?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 116,
+   "lastViews": null,
+   "dueAt": "2027-04-06T16:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhBAeBEgqEw",
+   "link": "https://www.instagram.com/reel/DhBAeBEgqEw/",
+   "headline": "Dünyanın En Hafif Metali Hangisi?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 121,
+   "lastViews": null,
+   "dueAt": "2027-04-07T15:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhBBVODqdp2",
+   "link": "https://www.instagram.com/reel/DhBBVODqdp2/",
+   "headline": "Yıllar Süren Mezar Arayışı!",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 114,
+   "lastViews": null,
+   "dueAt": "2027-04-08T07:56:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhBBNM5vBcs",
+   "link": "https://www.instagram.com/reel/DhBBNM5vBcs/",
+   "headline": "Memeliler Kışa Nasıl Hazırlanıyor?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 131,
+   "lastViews": null,
+   "dueAt": "2027-04-13T16:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhBBC5rg0Zw",
+   "link": "https://www.instagram.com/reel/DhBBC5rg0Zw/",
+   "headline": "Küçük Memelilerin Hayatta Kalma Sırrı!",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 123,
+   "lastViews": null,
+   "dueAt": "2027-04-14T15:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhBA281BFXB",
+   "link": "https://www.instagram.com/reel/DhBA281BFXB/",
+   "headline": "Arkadaşını İstasyonda Buldu!",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 112,
+   "lastViews": null,
+   "dueAt": "2027-04-15T07:56:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhBAscPB70F",
+   "link": "https://www.instagram.com/reel/DhBAscPB70F/",
+   "headline": "Mucit Neden Uyuyamıyor?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 113,
+   "lastViews": null,
+   "dueAt": "2027-04-20T16:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDfVUDNl2E",
+   "link": "https://www.instagram.com/reel/DhDfVUDNl2E/",
+   "headline": "Peru'da Neden Deprem Oluyor?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 399,
+   "lastViews": null,
+   "dueAt": "2027-04-21T15:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDfNufz28j",
+   "link": "https://www.instagram.com/reel/DhDfNufz28j/",
+   "headline": "Elektrikli Arabalar İçin Hangi Metaller Gerekli?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 0,
+   "lastViews": null,
+   "dueAt": "2027-04-22T07:56:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDfk0LOEEx",
+   "link": "https://www.instagram.com/reel/DhDfk0LOEEx/",
+   "headline": "Kalpli Yastığı Kim Verdi?",
+   "status": "kuyrukta",
+   "attemptCount": 2,
+   "firstViews": 0,
+   "lastViews": null,
+   "dueAt": "2027-04-27T16:28:00.000Z",
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDfp7txlXm",
+   "link": "https://www.instagram.com/reel/DhDfp7txlXm/",
+   "headline": "New York'un Eski Adı Neydi?",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 116,
+   "lastViews": 116,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDfvIeg4yU",
+   "link": "https://www.instagram.com/reel/DhDfvIeg4yU/",
+   "headline": "Satıcı mı, Müşteri mi? İşler Karıştı!",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 0,
+   "lastViews": 0,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDfzfloflA",
+   "link": "https://www.instagram.com/reel/DhDfzfloflA/",
+   "headline": "Firavunun Mezarında Binlerce Eşya!",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 115,
+   "lastViews": 115,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDf4NAOzOw",
+   "link": "https://www.instagram.com/reel/DhDf4NAOzOw/",
+   "headline": "Hiç Süpermarkete Gittin mi? 😂",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 130,
+   "lastViews": 130,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDf9BtBAaI",
+   "link": "https://www.instagram.com/reel/DhDf9BtBAaI/",
+   "headline": "Kendi Evinde Kaybolan Mucit!",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 131,
+   "lastViews": 131,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDgFdMp-UQ",
+   "link": "https://www.instagram.com/reel/DhDgFdMp-UQ/",
+   "headline": "Balinaların Kabarcık Tuzakları!",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 795,
+   "lastViews": 795,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDgLyaR_fQ",
+   "link": "https://www.instagram.com/reel/DhDgLyaR_fQ/",
+   "headline": "Tek Tuşla Dondurma Değişiyor!",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 119,
+   "lastViews": 119,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDgQ7CB2bx",
+   "link": "https://www.instagram.com/reel/DhDgQ7CB2bx/",
+   "headline": "Üç Haftalık Sütü Geri Getirdi! 😂",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 121,
+   "lastViews": 121,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDgPFMBFUp",
+   "link": "https://www.instagram.com/reel/DhDgPFMBFUp/",
+   "headline": "Paris Aslında Bir Adada mı Kuruldu?",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 118,
+   "lastViews": 118,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDgZCshwuZ",
+   "link": "https://www.instagram.com/reel/DhDgZCshwuZ/",
+   "headline": "Sam Evden Kovulacak mı?",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 129,
+   "lastViews": 129,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDgfwrM7ed",
+   "link": "https://www.instagram.com/reel/DhDgfwrM7ed/",
+   "headline": "Papağanlar Neden Kil Yiyor?",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 122,
+   "lastViews": 122,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDgq_GR6mN",
+   "link": "https://www.instagram.com/reel/DhDgq_GR6mN/",
+   "headline": "Saf Altından Yapılan Tabut!",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 114,
+   "lastViews": 114,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDgrK6syc6",
+   "link": "https://www.instagram.com/reel/DhDgrK6syc6/",
+   "headline": "Dinozorların Sonunu Getiren Asteroid!",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 393,
+   "lastViews": 393,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhDgvNzBn97",
+   "link": "https://www.instagram.com/reel/DhDgvNzBn97/",
+   "headline": "Bir Köpek Balığı Ömrü Boyunca 30.000 Diş Kullanabilir mi?",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 126,
+   "lastViews": 126,
+   "dueAt": null,
+   "lastChecked": "2026-12-21T06:00:01Z"
   }
  ]
 }
