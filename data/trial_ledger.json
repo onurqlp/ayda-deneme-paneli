@@ -1,12 +1,14 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T06:00:01Z",
+ "updatedAt": "2026-12-22T10:59:07Z",
  "settings": {
   "maxViews": 1000,
   "minAgeDays": 3,
   "maxAttempts": 2,
   "scanWindowDays": 30,
-  "maxNewPerRun": 20
+  "maxNewPerRun": 20,
+  "dailyTarget": 20,
+  "intervalMinutes": 30
  },
  "items": [
   {
@@ -19,7 +21,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 129
     },
     {
@@ -41,7 +43,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 122
     },
     {
@@ -63,7 +65,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 118
     },
     {
@@ -85,7 +87,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 111
     },
     {
@@ -107,7 +109,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 120
     },
     {
@@ -129,7 +131,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 0
     },
     {
@@ -151,7 +153,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 155
     },
     {
@@ -173,8 +175,8 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
-     "views": 149
+     "checkedAt": "2026-12-22T10:59:07Z",
+     "views": 150
     },
     {
      "n": 2,
@@ -195,7 +197,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 120
     },
     {
@@ -217,7 +219,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 126
     },
     {
@@ -239,7 +241,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 106
     },
     {
@@ -261,7 +263,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 116
     },
     {
@@ -283,7 +285,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 113
     },
     {
@@ -305,7 +307,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 379
     },
     {
@@ -327,7 +329,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 114
     },
     {
@@ -349,7 +351,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 0
     },
     {
@@ -371,7 +373,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 142
     },
     {
@@ -393,8 +395,8 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
-     "views": 229
+     "checkedAt": "2026-12-22T10:59:07Z",
+     "views": 230
     },
     {
      "n": 2,
@@ -415,7 +417,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 119
     },
     {
@@ -437,7 +439,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 122
     },
     {
@@ -459,7 +461,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 149
     },
     {
@@ -481,7 +483,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 138
     },
     {
@@ -503,7 +505,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 133
     },
     {
@@ -525,7 +527,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 128
     },
     {
@@ -547,7 +549,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 114
     },
     {
@@ -569,7 +571,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 121
     },
     {
@@ -591,7 +593,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 124
     },
     {
@@ -613,7 +615,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 122
     },
     {
@@ -635,7 +637,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 196
     },
     {
@@ -657,7 +659,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 132
     },
     {
@@ -679,7 +681,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 126
     },
     {
@@ -701,7 +703,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 107
     },
     {
@@ -723,7 +725,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 136
     },
     {
@@ -745,7 +747,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 136
     },
     {
@@ -767,7 +769,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 148
     },
     {
@@ -789,7 +791,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 118
     },
     {
@@ -811,7 +813,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 115
     },
     {
@@ -833,7 +835,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 176
     },
     {
@@ -855,7 +857,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 1
     },
     {
@@ -877,7 +879,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 151
     },
     {
@@ -899,7 +901,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 145
     },
     {
@@ -921,7 +923,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 121
     },
     {
@@ -943,7 +945,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 112
     },
     {
@@ -965,7 +967,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 118
     },
     {
@@ -987,7 +989,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 114
     },
     {
@@ -1009,7 +1011,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 116
     },
     {
@@ -1031,7 +1033,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 121
     },
     {
@@ -1053,7 +1055,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 114
     },
     {
@@ -1075,7 +1077,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 131
     },
     {
@@ -1097,7 +1099,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 123
     },
     {
@@ -1119,7 +1121,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 112
     },
     {
@@ -1141,7 +1143,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 113
     },
     {
@@ -1163,7 +1165,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 399
     },
     {
@@ -1185,7 +1187,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 0
     },
     {
@@ -1207,7 +1209,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 0
     },
     {
@@ -1229,7 +1231,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 116
     }
    ],
@@ -1245,7 +1247,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 0
     }
    ],
@@ -1261,7 +1263,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 115
     }
    ],
@@ -1277,7 +1279,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 130
     }
    ],
@@ -1293,7 +1295,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 131
     }
    ],
@@ -1309,7 +1311,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 795
     }
    ],
@@ -1325,7 +1327,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 119
     }
    ],
@@ -1341,7 +1343,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 121
     }
    ],
@@ -1357,7 +1359,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 118
     }
    ],
@@ -1373,7 +1375,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 129
     }
    ],
@@ -1389,7 +1391,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 122
     }
    ],
@@ -1405,7 +1407,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 114
     }
    ],
@@ -1421,7 +1423,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 393
     }
    ],
@@ -1437,11 +1439,75 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-21T06:00:01Z",
+     "checkedAt": "2026-12-22T10:59:07Z",
      "views": 126
     }
    ],
    "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhGFoe2xrrQ",
+   "originalPostId": "6b26496acc85d77ed224f4f4",
+   "link": "https://www.instagram.com/reel/DhGFoe2xrrQ/",
+   "headline": "Almanca gerçekten zor mu, yoksa beynin sana öyle mi söylüyor?",
+   "text": "Almanca gerçekten zor mu, yoksa beynin sana öyle mi söylüyor?\n\nYeni bir dil öğrenmek gözünde büyüyor olabilir. Ama düşün: Her gün farkında olmadan yeni kelimeler öğreniyor, farklı seslere alışıyor ve yeni bilgiler ediniyorsun.\n\nPeki Almancayı neden öğrenemeyesin? 🤔\n\n💙 AYDA Dil Okulu'nda Almancayı doğru yöntemlerle, adım adım keşfet!\n\n📚 Yeni kelimeler öğren.\n🎧 Dinleme becerini geliştir.\n🗣️ Konuşma pratiği kazan.\n✍️ Öğrendiklerini pekiştir.\n\n✨ Unutma, dil öğrenmek bir zekâ yarışı değil, doğru yöntemlerle ilerleyen bir süreçtir.\n\n🚀 Almancanın zor olduğuna inanmayı bırak, öğrenmenin yolunu değiştir!\n\n📩 Almanca eğitimlerimiz hakkında detaylı bilgi almak için bizimle iletişime geç.\n\n💙 AYDA Dil Okulu | Öğrenmenin yolunu değiştir!\n\n#AYDADilOkulu #Almanca #AlmancaKursu #AlmancaEğitimi #AlmancaÖğren #DeutschLernen #DilÖğrenimi #AlmancaKonuşma #DilEğitimi",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-22T10:59:07Z",
+     "views": 489
+    }
+   ],
+   "lastChecked": "2026-12-22T10:59:07Z"
+  },
+  {
+   "shortcode": "DhH_KGVOlHj",
+   "originalPostId": "6b25cb5f8673e6a3c93707df",
+   "link": "https://www.instagram.com/reel/DhH_KGVOlHj/",
+   "headline": "BUNLAR YER Mİ, YÖN MÜ?",
+   "text": "BUNLAR YER Mİ, YÖN MÜ?\n\nsein, stehen, liegen → Dativ · gehen, legen, stellen → Akkusativ\n\nAYDA Kelime Dersi\n\n#almanca #almancaöğreniyorum #aydadil #wortschatz #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-22T10:59:07Z",
+     "views": 117
+    }
+   ],
+   "lastChecked": "2026-12-22T10:59:07Z"
+  },
+  {
+   "shortcode": "DhIESpiAMz9",
+   "originalPostId": "6b25cb485bae8586b370eac7",
+   "link": "https://www.instagram.com/reel/DhIESpiAMz9/",
+   "headline": "BEIM, IM, ZUM... HEPSİ NE?!",
+   "text": "BEIM, IM, ZUM... HEPSİ NE?!\n\nEdat + artikel kaynaşması\n\nAYDA Kelime Dersi\n\n#almanca #almancaöğreniyorum #aydadil #wortschatz #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-22T10:59:07Z",
+     "views": 113
+    }
+   ],
+   "lastChecked": "2026-12-22T10:59:07Z"
+  },
+  {
+   "shortcode": "DhIHjOazzQv",
+   "originalPostId": "6b25cb31200e677762fee998",
+   "link": "https://www.instagram.com/reel/DhIHjOazzQv/",
+   "headline": "ERKEKLERİN ARASINDA!",
+   "text": "ERKEKLERİN ARASINDA!\n\nNerede? → Dativ\n\nAYDA Kelime Dersi\n\n#almanca #almancaöğreniyorum #aydadil #wortschatz #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-22T10:59:07Z",
+     "views": 118
+    }
+   ],
+   "lastChecked": "2026-12-22T10:59:07Z"
   }
  ]
 }

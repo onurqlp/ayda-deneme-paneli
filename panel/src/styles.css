@@ -1413,3 +1413,56 @@ h1 span {
     transform: rotate(360deg);
   }
 }
+
+.cadence-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.cadence-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.cadence-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 4px var(--green-soft);
+  flex: none;
+}
+
+.cadence-text {
+  font-size: 0.92rem;
+  color: var(--text);
+}
+
+.cadence-muted {
+  color: var(--muted);
+}
+
+.cadence-track {
+  flex: 1 1 160px;
+  max-width: 320px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--panel-deep);
+  overflow: hidden;
+}
+
+.cadence-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), var(--green));
+}

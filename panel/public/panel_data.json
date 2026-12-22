@@ -1,16 +1,24 @@
 {
- "updatedAt": "2026-12-21T06:00:48Z",
+ "updatedAt": "2026-12-22T10:59:08Z",
  "settings": {
   "maxViews": 1000,
   "minAgeDays": 3,
   "maxAttempts": 2,
   "scanWindowDays": 30,
-  "maxNewPerRun": 20
+  "maxNewPerRun": 20,
+  "dailyTarget": 20,
+  "intervalMinutes": 30
+ },
+ "cadence": {
+  "dailyTarget": 20,
+  "intervalMinutes": 30,
+  "todaySent": 3,
+  "date": "2026-12-22"
  },
  "summary": {
-  "total": 69,
+  "total": 73,
   "tuttu": 0,
-  "kuyrukta": 69,
+  "kuyrukta": 73,
   "bitti": 0,
   "birakildi": 0
  },
@@ -98,7 +106,7 @@
    "headline": "Havalı Görünmek Şart mı?",
    "status": "kuyrukta",
    "attemptCount": 2,
-   "firstViews": 149,
+   "firstViews": 150,
    "lastViews": null,
    "dueAt": "2027-02-24T15:28:00.000Z",
    "lastChecked": "2026-12-19T14:01:04Z"
@@ -208,7 +216,7 @@
    "headline": "İlk tanışmada işler biraz karışırsa… 😄 Almanca tanışma diyaloglarına e",
    "status": "kuyrukta",
    "attemptCount": 2,
-   "firstViews": 229,
+   "firstViews": 230,
    "lastViews": null,
    "dueAt": "2026-12-29T16:28:00.000Z",
    "lastChecked": "2026-12-19T13:44:01Z"
@@ -773,6 +781,50 @@
    "lastViews": 126,
    "dueAt": null,
    "lastChecked": "2026-12-21T06:00:01Z"
+  },
+  {
+   "shortcode": "DhGFoe2xrrQ",
+   "link": "https://www.instagram.com/reel/DhGFoe2xrrQ/",
+   "headline": "Almanca gerçekten zor mu, yoksa beynin sana öyle mi söylüyor?",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 489,
+   "lastViews": 489,
+   "dueAt": null,
+   "lastChecked": "2026-12-22T10:59:07Z"
+  },
+  {
+   "shortcode": "DhH_KGVOlHj",
+   "link": "https://www.instagram.com/reel/DhH_KGVOlHj/",
+   "headline": "BUNLAR YER Mİ, YÖN MÜ?",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 117,
+   "lastViews": 117,
+   "dueAt": null,
+   "lastChecked": "2026-12-22T10:59:07Z"
+  },
+  {
+   "shortcode": "DhIESpiAMz9",
+   "link": "https://www.instagram.com/reel/DhIESpiAMz9/",
+   "headline": "BEIM, IM, ZUM... HEPSİ NE?!",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 113,
+   "lastViews": 113,
+   "dueAt": null,
+   "lastChecked": "2026-12-22T10:59:07Z"
+  },
+  {
+   "shortcode": "DhIHjOazzQv",
+   "link": "https://www.instagram.com/reel/DhIHjOazzQv/",
+   "headline": "ERKEKLERİN ARASINDA!",
+   "status": "kuyrukta",
+   "attemptCount": 1,
+   "firstViews": 118,
+   "lastViews": 118,
+   "dueAt": null,
+   "lastChecked": "2026-12-22T10:59:07Z"
   }
  ]
 }

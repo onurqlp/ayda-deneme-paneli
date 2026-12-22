@@ -222,6 +222,32 @@ function SummaryCards({ summary }) {
   )
 }
 
+function CadenceBar({ cadence }) {
+  if (!cadence) return null
+  const target = asFiniteNumber(cadence.dailyTarget)
+  const sent = asFiniteNumber(cadence.todaySent) ?? 0
+  const interval = asFiniteNumber(cadence.intervalMinutes)
+  const ratio = target ? Math.min(100, (sent / target) * 100) : 0
+
+  return (
+    <section className="cadence-bar" aria-label="Günlük paylaşım ritmi">
+      <div className="cadence-info">
+        <span className="cadence-dot" aria-hidden="true" />
+        <span className="cadence-text">
+          Bugün paylaşılan deneme: <strong>{numberFormatter.format(sent)}</strong>
+          {target ? <> / {numberFormatter.format(target)}</> : null}
+          {interval ? <span className="cadence-muted"> · her {interval} dakikada bir</span> : null}
+        </span>
+      </div>
+      {target ? (
+        <div className="cadence-track" aria-hidden="true">
+          <span className="cadence-fill" style={{ width: `${ratio}%` }} />
+        </div>
+      ) : null}
+    </section>
+  )
+}
+
 function CompareRow({ label, value, scale, tone }) {
   const width =
     value === null || scale <= 0
@@ -462,6 +488,7 @@ export default function App() {
         ) : (
           <div className="dashboard">
             <SummaryCards summary={summary} />
+            <CadenceBar cadence={data?.cadence} />
             <ComparisonCard items={items} />
 
             <section className="list-panel" aria-labelledby="list-title">
