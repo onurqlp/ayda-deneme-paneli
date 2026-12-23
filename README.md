@@ -12,7 +12,7 @@ Instagram deneme (Trial Reel) paylaşımlarını takip eden küçük bir sistem:
 
 | Yol | Görev |
 |---|---|
-| `tools/buffer_dongu.py` | Haftalık döngü: tarar, karar verir, 2. denemeyi kuyruğa ekler, panel verisini yazar |
+| `tools/buffer_dongu.py` | Günlük döngü: tarar, karar verir, 2. denemeyi kuyruğa ekler, panel verisini yazar |
 | `tools/seed_ledger.py` | Tek seferlik: kayıt defterini mevcut durumdan tohumlar |
 | `data/trial_ledger.json` | Kayıt defteri: her videonun deneme geçmişi |
 | `panel/` | Vite + React paneli (`panel_data.json` dosyasını okur) |
@@ -42,7 +42,7 @@ npm run dev
 
 ## Otomasyon
 
-Haftalık (pazartesi 09:00) OpenCode otomasyonu `buffer_dongu.py --sync` komutunu çalıştırır.
+Günlük (her gün 09:00) OpenCode otomasyonu `buffer_dongu.py --sync` komutunu çalıştırır.
 
 ## Bağımlılıklar
 
