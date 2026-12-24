@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:32:13Z",
+ "updatedAt": "2026-12-24T14:57:39Z",
  "settings": {
   "maxViews": 500,
   "minAgeDays": 3,
@@ -220,7 +220,7 @@
    "attemptCount": 2,
    "firstViews": 231,
    "lastViews": null,
-   "dueAt": "2026-12-25T09:00:00Z",
+   "dueAt": "2026-12-24T15:30:00Z",
    "lastChecked": "2026-12-19T13:44:01Z"
   },
   {
@@ -231,7 +231,7 @@
    "attemptCount": 2,
    "firstViews": 119,
    "lastViews": null,
-   "dueAt": "2026-12-25T09:30:00Z",
+   "dueAt": "2026-12-24T16:00:00Z",
    "lastChecked": "2026-12-19T13:44:01Z"
   },
   {
@@ -242,7 +242,7 @@
    "attemptCount": 2,
    "firstViews": 122,
    "lastViews": null,
-   "dueAt": "2026-12-25T10:00:00Z",
+   "dueAt": "2026-12-24T16:30:00Z",
    "lastChecked": "2026-12-19T13:44:01Z"
   },
   {
@@ -253,7 +253,7 @@
    "attemptCount": 2,
    "firstViews": 149,
    "lastViews": null,
-   "dueAt": "2026-12-25T10:30:00Z",
+   "dueAt": "2026-12-24T17:00:00Z",
    "lastChecked": "2026-12-19T13:44:01Z"
   },
   {
@@ -264,7 +264,7 @@
    "attemptCount": 2,
    "firstViews": 138,
    "lastViews": null,
-   "dueAt": "2026-12-25T11:00:00Z",
+   "dueAt": "2026-12-24T17:30:00Z",
    "lastChecked": "2026-12-19T13:44:01Z"
   },
   {
@@ -275,7 +275,7 @@
    "attemptCount": 2,
    "firstViews": 133,
    "lastViews": null,
-   "dueAt": "2026-12-25T11:30:00Z",
+   "dueAt": "2026-12-24T18:00:00Z",
    "lastChecked": "2026-12-19T13:44:01Z"
   },
   {
@@ -286,7 +286,7 @@
    "attemptCount": 2,
    "firstViews": 128,
    "lastViews": null,
-   "dueAt": "2026-12-25T12:00:00Z",
+   "dueAt": "2026-12-24T18:30:00Z",
    "lastChecked": "2026-12-19T13:44:01Z"
   },
   {
