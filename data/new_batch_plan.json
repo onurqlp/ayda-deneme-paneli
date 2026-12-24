@@ -1,0 +1,621 @@
+{
+ "createdAt": "2026-12-24T15:01:17Z",
+ "source": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI",
+ "totalFiles": 99,
+ "files": [
+  {
+   "name": "BL-YENI-001.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-001.mp4",
+   "size": 7568373
+  },
+  {
+   "name": "BL-YENI-002.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-002.mp4",
+   "size": 6991268
+  },
+  {
+   "name": "BL-YENI-003.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-003.mp4",
+   "size": 7251821
+  },
+  {
+   "name": "BL-YENI-004.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-004.mp4",
+   "size": 8163642
+  },
+  {
+   "name": "BL-YENI-008.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-008.mp4",
+   "size": 6370035
+  },
+  {
+   "name": "BL-YENI-010.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-010.mp4",
+   "size": 12419321
+  },
+  {
+   "name": "BL-YENI-011.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-011.mp4",
+   "size": 15264587
+  },
+  {
+   "name": "BL-YENI-012.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-012.mp4",
+   "size": 8644320
+  },
+  {
+   "name": "BL-YENI-013.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-013.mp4",
+   "size": 8579898
+  },
+  {
+   "name": "BL-YENI-014.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-014.mp4",
+   "size": 4755104
+  },
+  {
+   "name": "BL-YENI-015.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\BL-YENI-015.mp4",
+   "size": 3969899
+  },
+  {
+   "name": "DZ-YENI-001.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-001.mp4",
+   "size": 3897561
+  },
+  {
+   "name": "DZ-YENI-002.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-002.mp4",
+   "size": 1864641
+  },
+  {
+   "name": "DZ-YENI-003.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-003.mp4",
+   "size": 3024754
+  },
+  {
+   "name": "DZ-YENI-004.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-004.mp4",
+   "size": 2122360
+  },
+  {
+   "name": "DZ-YENI-005.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-005.mp4",
+   "size": 3514882
+  },
+  {
+   "name": "DZ-YENI-006.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-006.mp4",
+   "size": 8562265
+  },
+  {
+   "name": "DZ-YENI-007.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-007.mp4",
+   "size": 3867573
+  },
+  {
+   "name": "DZ-YENI-008.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-008.mp4",
+   "size": 3262352
+  },
+  {
+   "name": "DZ-YENI-009.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-009.mp4",
+   "size": 3243943
+  },
+  {
+   "name": "DZ-YENI-010.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-010.mp4",
+   "size": 4231097
+  },
+  {
+   "name": "DZ-YENI-011.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-011.mp4",
+   "size": 4383123
+  },
+  {
+   "name": "DZ-YENI-012.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-012.mp4",
+   "size": 3198848
+  },
+  {
+   "name": "DZ-YENI-013.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-013.mp4",
+   "size": 2944384
+  },
+  {
+   "name": "DZ-YENI-014.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-014.mp4",
+   "size": 3528676
+  },
+  {
+   "name": "DZ-YENI-015.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-015.mp4",
+   "size": 4235581
+  },
+  {
+   "name": "DZ-YENI-016.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-016.mp4",
+   "size": 3124092
+  },
+  {
+   "name": "DZ-YENI-017.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-017.mp4",
+   "size": 3173125
+  },
+  {
+   "name": "DZ-YENI-018.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-018.mp4",
+   "size": 3491982
+  },
+  {
+   "name": "DZ-YENI-019.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-019.mp4",
+   "size": 3366495
+  },
+  {
+   "name": "DZ-YENI-020.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-020.mp4",
+   "size": 3938630
+  },
+  {
+   "name": "DZ-YENI-021.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-021.mp4",
+   "size": 2541489
+  },
+  {
+   "name": "DZ-YENI-022.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-022.mp4",
+   "size": 3315170
+  },
+  {
+   "name": "DZ-YENI-023.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-023.mp4",
+   "size": 3006224
+  },
+  {
+   "name": "DZ-YENI-024.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-024.mp4",
+   "size": 2267305
+  },
+  {
+   "name": "DZ-YENI-025.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\DZ-YENI-025.mp4",
+   "size": 1882802
+  },
+  {
+   "name": "ESRA-S001.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S001.mp4",
+   "size": 2153663
+  },
+  {
+   "name": "ESRA-S002.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S002.mp4",
+   "size": 2166922
+  },
+  {
+   "name": "ESRA-S004.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S004.mp4",
+   "size": 2400047
+  },
+  {
+   "name": "ESRA-S005.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S005.mp4",
+   "size": 2764057
+  },
+  {
+   "name": "ESRA-S006.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S006.mp4",
+   "size": 2180181
+  },
+  {
+   "name": "ESRA-S007.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S007.mp4",
+   "size": 2480557
+  },
+  {
+   "name": "ESRA-S008.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S008.mp4",
+   "size": 1864987
+  },
+  {
+   "name": "ESRA-S011.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S011.mp4",
+   "size": 1504865
+  },
+  {
+   "name": "ESRA-S012.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S012.mp4",
+   "size": 2708605
+  },
+  {
+   "name": "ESRA-S013.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S013.mp4",
+   "size": 1613959
+  },
+  {
+   "name": "ESRA-S014.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S014.mp4",
+   "size": 2160367
+  },
+  {
+   "name": "ESRA-S015.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S015.mp4",
+   "size": 2161237
+  },
+  {
+   "name": "ESRA-S016.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S016.mp4",
+   "size": 2150348
+  },
+  {
+   "name": "ESRA-S017.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S017.mp4",
+   "size": 2134206
+  },
+  {
+   "name": "ESRA-S018.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S018.mp4",
+   "size": 2155611
+  },
+  {
+   "name": "ESRA-S019.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S019.mp4",
+   "size": 2152977
+  },
+  {
+   "name": "ESRA-S020.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S020.mp4",
+   "size": 2140531
+  },
+  {
+   "name": "ESRA-S021.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S021.mp4",
+   "size": 2703371
+  },
+  {
+   "name": "ESRA-S022.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S022.mp4",
+   "size": 3893849
+  },
+  {
+   "name": "ESRA-S026.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S026.mp4",
+   "size": 1031456
+  },
+  {
+   "name": "ESRA-S027.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S027.mp4",
+   "size": 3417794
+  },
+  {
+   "name": "ESRA-S028.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S028.mp4",
+   "size": 1954657
+  },
+  {
+   "name": "ESRA-S029.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S029.mp4",
+   "size": 1105924
+  },
+  {
+   "name": "ESRA-S030.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S030.mp4",
+   "size": 1116136
+  },
+  {
+   "name": "ESRA-S032.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S032.mp4",
+   "size": 1131262
+  },
+  {
+   "name": "ESRA-S039.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S039.mp4",
+   "size": 1806158
+  },
+  {
+   "name": "ESRA-S040.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S040.mp4",
+   "size": 2489622
+  },
+  {
+   "name": "ESRA-S044.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S044.mp4",
+   "size": 2916266
+  },
+  {
+   "name": "ESRA-S045.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S045.mp4",
+   "size": 2194359
+  },
+  {
+   "name": "ESRA-S046.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S046.mp4",
+   "size": 2541402
+  },
+  {
+   "name": "ESRA-S050.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ESRA-S050.mp4",
+   "size": 2069126
+  },
+  {
+   "name": "FM-YENI-001.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-001.mp4",
+   "size": 4030507
+  },
+  {
+   "name": "FM-YENI-002.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-002.mp4",
+   "size": 5677289
+  },
+  {
+   "name": "FM-YENI-003.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-003.mp4",
+   "size": 6317019
+  },
+  {
+   "name": "FM-YENI-004.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-004.mp4",
+   "size": 8191885
+  },
+  {
+   "name": "FM-YENI-005.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-005.mp4",
+   "size": 6542761
+  },
+  {
+   "name": "FM-YENI-006.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-006.mp4",
+   "size": 1951604
+  },
+  {
+   "name": "FM-YENI-007.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-007.mp4",
+   "size": 5226516
+  },
+  {
+   "name": "FM-YENI-008.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-008.mp4",
+   "size": 8835132
+  },
+  {
+   "name": "FM-YENI-009.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-009.mp4",
+   "size": 3258906
+  },
+  {
+   "name": "FM-YENI-010.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\FM-YENI-010.mp4",
+   "size": 4461743
+  },
+  {
+   "name": "ONUR-C007.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-C007.mp4",
+   "size": 1946688
+  },
+  {
+   "name": "ONUR-C084.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-C084.mp4",
+   "size": 1979589
+  },
+  {
+   "name": "ONUR-S002.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S002.mp4",
+   "size": 1682487
+  },
+  {
+   "name": "ONUR-S004.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S004.mp4",
+   "size": 1800873
+  },
+  {
+   "name": "ONUR-S006.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S006.mp4",
+   "size": 1940477
+  },
+  {
+   "name": "ONUR-S008.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S008.mp4",
+   "size": 1741144
+  },
+  {
+   "name": "ONUR-S011.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S011.mp4",
+   "size": 1386017
+  },
+  {
+   "name": "ONUR-S018.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S018.mp4",
+   "size": 1334921
+  },
+  {
+   "name": "ONUR-S021.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S021.mp4",
+   "size": 1560146
+  },
+  {
+   "name": "ONUR-S022.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S022.mp4",
+   "size": 1630952
+  },
+  {
+   "name": "ONUR-S026.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S026.mp4",
+   "size": 1364674
+  },
+  {
+   "name": "ONUR-S027.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S027.mp4",
+   "size": 1649652
+  },
+  {
+   "name": "ONUR-S028.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S028.mp4",
+   "size": 1679054
+  },
+  {
+   "name": "ONUR-S029.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S029.mp4",
+   "size": 2682289
+  },
+  {
+   "name": "ONUR-S030.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S030.mp4",
+   "size": 2208631
+  },
+  {
+   "name": "ONUR-S032.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S032.mp4",
+   "size": 1372910
+  },
+  {
+   "name": "ONUR-S034.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S034.mp4",
+   "size": 1747537
+  },
+  {
+   "name": "ONUR-S035.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S035.mp4",
+   "size": 1648509
+  },
+  {
+   "name": "ONUR-S043.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S043.mp4",
+   "size": 1582764
+  },
+  {
+   "name": "ONUR-S044.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S044.mp4",
+   "size": 1389144
+  },
+  {
+   "name": "ONUR-S049.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S049.mp4",
+   "size": 1530625
+  },
+  {
+   "name": "ONUR-S050.mp4",
+   "path": "E:\\AYDASTUDİO\\07_SHORTS_SERI\\TESLIM_EN_IYI\\ONUR-S050.mp4",
+   "size": 2784281
+  }
+ ],
+ "indexPreview": [
+  {
+   "id": "BL-YENI-001",
+   "set": "SERI",
+   "karar": "PASS",
+   "hook1": "GELENEK BİLDİRME",
+   "hook2": "aufweisen + Akkusativ",
+   "lines": [
+    "GELENEK BİLDİRME",
+    "aufweisen + Akkusativ",
+    "zengin geleneği vardır",
+    "seit + Dativ",
+    "Dativ ile başlangıç zamanı"
+   ],
+   "t0": 25.7,
+   "t1": 50.7,
+   "source": "E:\\AYDASTUDİO\\01_PROJELER\\KINO\\D_AYDA_KINO\\14_Das_Buegelspiel\\DAS_BUEGELSPIEL_LVR_1080p.webm",
+   "soz_kaniti": "Das Bügelspiel weist eine reiche geschichtliche Überlieferung seit dem / Bügel oyunu, Orta Çağ'ın sonlarından beri Flandre, Hollanda ve",
+   "ekran_kaniti": "Okunabilir metin: «Das Bügelspiel weist eine reiche ges» / «Bügel oyunu, Orta Çağ'ın sonlarından» (üstte «Bügel oyunu, Orta / Das Bügelspiel weist eine»); sahne: kilise içinde altın yaldızlı kanatlı altar (Bügelspiel / Orta Çağ dini sanatı), boş veya siyah kare değil.",
+   "kazanim_kaniti": "aufweisen + Akkusativ + seit + Dativ: Das Bügelspiel weist eine reiche geschichtliche Überlieferung seit dem ... = Bügel oyununun …'dan beri zengin bir tarihsel geleneği/aktarımı vardır.",
+   "hook_px": [
+    879.0,
+    848.0
+   ],
+   "punto": [
+    96,
+    73
+   ],
+   "sol_px": [
+    294.0,
+    442.0,
+    421.0,
+    206.0,
+    449.0
+   ],
+   "altyazi_cue_sayisi": 1,
+   "altyazi_ilk_cue_tr": "Bügel oyunu, Orta Çağ'ın sonlarından beri Flandre, Hollanda ve",
+   "ui": "night_blue_original_sub",
+   "dosya": "TESLIM_EN_IYI/BL-YENI-001.mp4"
+  },
+  {
+   "id": "BL-YENI-002",
+   "set": "SERI",
+   "karar": "PASS",
+   "hook1": "ZAMAN BAŞTA",
+   "hook2": "Zeit + Verb + Subjekt",
+   "lines": [
+    "ZAMAN BAŞTA, FİİL İKİNCİ",
+    "Zeit + Verb + Subjekt",
+    "zaman başta, fiil ikinci",
+    "schuf: Präteritum",
+    "geçmiş zaman: yaptı"
+   ],
+   "t0": 39.6,
+   "t1": 64.6,
+   "source": "E:\\AYDASTUDİO\\01_PROJELER\\KINO\\D_AYDA_KINO\\14_Das_Buegelspiel\\DAS_BUEGELSPIEL_LVR_1080p.webm",
+   "soz_kaniti": "Maria in Kempen. 1513 schuf der Antwerpener Bildschnitzer / kilisesinde. 1513'te Antwerpenli heykeltıraş ve ressam",
+   "ekran_kaniti": "Okunabilir metin: «Maria in Kempen. 1513 schuf der Antw» / «kilisesinde. 1513'te Antwerpenli hey» (üstte «kilisesinde. / Maria in Kempen. 1513»); sahne: Maria in Kempen kilisesindeki yaldızlı oyma altar ayrıntısı, boş veya siyah kare değil.",
+   "kazanim_kaniti": "Zaman ögesi cümle başında, fiil 2. sırada: 1513 schuf der Antwerpener Bildschnitzer ... = 1513'te Antwerpenli oyma ustası/heykeltraş …'ı yaptı (schuf = schaffen'in geçmiş zamanı).",
+   "hook_px": [
+    737.0,
+    756.0
+   ],
+   "punto": [
+    99,
+    73
+   ],
+   "sol_px": [
+    411.0,
+    395.0,
+    416.0,
+    323.0,
+    355.0
+   ],
+   "altyazi_cue_sayisi": 2,
+   "altyazi_ilk_cue_tr": "kilisesinde.",
+   "ui": "night_blue_original_sub",
+   "dosya": "TESLIM_EN_IYI/BL-YENI-002.mp4"
+  },
+  {
+   "id": "BL-YENI-003",
+   "set": "SERI",
+   "karar": "PASS",
+   "hook1": "AMAÇ BİLDİRME",
+   "hook2": "es geht darum",
+   "lines": [
+    "AMAÇ BİLDİRME",
+    "es geht darum",
+    "amaç şudur, hedef budur",
+    "mithilfe + Genitiv",
+    "yardımıyla, vasıtasıyla"
+   ],
+   "t0": 54.2,
+   "t1": 79.2,
+   "source": "E:\\AYDASTUDİO\\01_PROJELER\\KINO\\D_AYDA_KINO\\14_Das_Buegelspiel\\DAS_BUEGELSPIEL_LVR_1080p.webm",
+   "soz_kaniti": "Beim Bügeln geht es darum, mithilfe / Bügel oyununda amaç: kürek biçimli sopa",
+   "ekran_kaniti": "Karede kürek biçimli sopayla topu Bügel pistinde iten oyuncunun elleri ve ahşap zemin görülüyor; okunabilir metin: «Bügel oyununda / Beim Bügeln geht es», «Beim Bügeln geht es darum, mithilfe», «Bügel oyununda amaç: kürek biçimli s». Boş/siyah değil, sahneyle uyumlu.",
+   "kazanim_kaniti": "Bei + Dativ geht es darum, mithilfe ... = «Bügel oyununda amaç: ... yardımıyla»; 'es geht darum' ile amaç bildirme kalıbı.",
+   "hook_px": [
+    802.0,
+    550.0
+   ],
+   "punto": [
+    99,
+    73
+   ],
+   "sol_px": [
+    257.0,
+    285.0,
+    484.0,
+    317.0,
+    380.0
+   ],
+   "altyazi_cue_sayisi": 1,
+   "altyazi_ilk_cue_tr": "Bügel oyununda amaç: kürek biçimli sopa",
+   "ui": "night_blue_original_sub",
+   "dosya": "TESLIM_EN_IYI/BL-YENI-003.mp4"
+  }
+ ]
+}
