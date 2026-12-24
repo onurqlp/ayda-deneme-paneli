@@ -227,6 +227,7 @@ function CadenceBar({ cadence }) {
   const target = asFiniteNumber(cadence.dailyTarget)
   const sent = asFiniteNumber(cadence.todaySent) ?? 0
   const interval = asFiniteNumber(cadence.intervalMinutes)
+  const startHour = asFiniteNumber(cadence.startHour)
   const ratio = target ? Math.min(100, (sent / target) * 100) : 0
 
   return (
@@ -237,6 +238,7 @@ function CadenceBar({ cadence }) {
           Bugün paylaşılan deneme: <strong>{numberFormatter.format(sent)}</strong>
           {target ? <> / {numberFormatter.format(target)}</> : null}
           {interval ? <span className="cadence-muted"> · her {interval} dakikada bir</span> : null}
+          {startHour !== null ? <span className="cadence-muted"> · {String(startHour).padStart(2, '0')}:00'de başlar</span> : null}
         </span>
       </div>
       {target ? (

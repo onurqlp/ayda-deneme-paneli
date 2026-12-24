@@ -48,6 +48,7 @@ DEFAULT_SETTINGS = {
     "maxNewPerRun": 20,
     "dailyTarget": 20,
     "intervalMinutes": 30,
+    "startHour": 12,
 }
 
 LOCAL_TZ = timezone(timedelta(hours=3))  # Turkiye saati (yaz saati uygulamasi yok)
@@ -106,6 +107,13 @@ def utcnow() -> datetime:
 
 def default_ledger_settings() -> dict:
     return dict(DEFAULT_SETTINGS)
+
+
+def slot_times(start_hour: int = 12, step_min: int = 30, count: int = 20) -> list[str]:
+    base = datetime(2000, 1, 1, start_hour, 0)
+    return [
+        (base + timedelta(minutes=step_min * i)).strftime("%H:%M") for i in range(count)
+    ]
 
 
 def to_iso(dt: datetime) -> str:
@@ -223,7 +231,9 @@ class Buffer:
     def scheduled_posts(self, org_id: str, channel_id: str) -> list[dict]:
         return self._all_pages(SCHEDULED_QUERY, org_id, channel_id)
 
-    def create_trial_post(self, channel_id: str, text: str, asset_id: str) -> dict:
+    def create_trial_post(
+        self, channel_id: str, text: str, asset_id: str, due_at: str | None = None
+    ) -> dict:
         data = self.gql(
             CREATE_MUTATION,
             {
@@ -231,8 +241,9 @@ class Buffer:
                     "channelId": channel_id,
                     "text": text,
                     "assets": [{"video": {"id": asset_id}}],
-                    "mode": "addToQueue",
+                    "mode": "customScheduled" if due_at else "addToQueue",
                     "schedulingType": "automatic",
+                    **({"dueAt": due_at} if due_at else {}),
                     "metadata": {
                         "instagram": {
                             "type": "reel",
@@ -344,6 +355,7 @@ def build_panel_data(ledger: dict, today_sent: int = 0) -> dict:
     cadence = {
         "dailyTarget": ledger["settings"].get("dailyTarget", 20),
         "intervalMinutes": ledger["settings"].get("intervalMinutes", 30),
+        "startHour": ledger["settings"].get("startHour", 12),
         "todaySent": today_sent,
         "date": utcnow().astimezone(LOCAL_TZ).date().isoformat(),
     }
@@ -382,6 +394,35 @@ def run(args) -> int:
     )
     max_attempts = settings["maxAttempts"]
     budget = args.max_new if args.max_new is not None else settings["maxNewPerRun"]
+    slots = slot_times(
+        settings.get("startHour", 12),
+        settings.get("intervalMinutes", 30),
+        settings.get("dailyTarget", 20),
+    )
+    queued = buf.scheduled_posts(org["id"], channel["id"])
+    used = set()
+    for p in queued:
+        d = p.get("dueAt")
+        if not d:
+            continue
+        dt = from_iso(d).astimezone(LOCAL_TZ)
+        used.add(dt.strftime("%Y-%m-%d %H:%M"))
+
+    def next_slot():
+        now_local = utcnow().astimezone(LOCAL_TZ)
+        day = now_local.date()
+        for _ in range(365):
+            for s in slots:
+                hh, mm = s.split(":")
+                dt = datetime(
+                    day.year, day.month, day.day, int(hh), int(mm), tzinfo=LOCAL_TZ
+                )
+                key = dt.strftime("%Y-%m-%d %H:%M")
+                if key not in used and dt > now_local + timedelta(minutes=10):
+                    used.add(key)
+                    return to_iso(dt)
+            day += timedelta(days=1)
+        return None
 
     now = utcnow()
     window_start = now - timedelta(days=settings["scanWindowDays"])
@@ -490,7 +531,9 @@ def run(args) -> int:
                     local = download_reel(item["link"], Path(tmp))
                     asset_id = buf.upload_video(local, org["id"])
 
-            post = buf.create_trial_post(channel["id"], item["text"], asset_id)
+            post = buf.create_trial_post(
+                channel["id"], item["text"], asset_id, due_at=next_slot()
+            )
             item["attempts"].append(
                 {
                     "n": len(item["attempts"]) + 1,
