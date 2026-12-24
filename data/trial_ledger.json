@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T11:06:08Z",
+ "updatedAt": "2026-12-24T06:00:01Z",
  "settings": {
   "maxViews": 500,
   "minAgeDays": 3,
@@ -21,7 +21,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 129
     },
     {
@@ -43,7 +43,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 122
     },
     {
@@ -65,7 +65,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 118
     },
     {
@@ -87,7 +87,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 111
     },
     {
@@ -109,7 +109,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 120
     },
     {
@@ -131,7 +131,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 0
     },
     {
@@ -153,8 +153,8 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
-     "views": 155
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 156
     },
     {
      "n": 2,
@@ -175,7 +175,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 150
     },
     {
@@ -197,7 +197,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 120
     },
     {
@@ -219,7 +219,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 126
     },
     {
@@ -241,7 +241,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 106
     },
     {
@@ -263,8 +263,8 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
-     "views": 116
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 117
     },
     {
      "n": 2,
@@ -285,7 +285,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 113
     },
     {
@@ -307,7 +307,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 379
     },
     {
@@ -325,18 +325,19 @@
    "link": "https://www.instagram.com/reel/Dg7yUk5ADZs/",
    "headline": "Bir trenin hızı iki katına çıkarsa tünelde oluşan ses de iki katına mı",
    "text": "Bir trenin hızı iki katına çıkarsa tünelde oluşan ses de iki katına mı çıkar? 🚄\n\nCevap seni şaşırtabilir!\n\nBugün bilim öğrenirken Almancamızı da geliştiriyoruz.\n\n🇩🇪 die Geschwindigkeit – Hız\n🇩🇪 der Tunnelknall – Tünelde oluşan patlama benzeri ses\n🇩🇪 doppelt – İki kat\n\nAYDA ile Almanca öğrenirken dünyayı keşfet!\n\n🎥 Türkçe altyazılı belgeselin tamamı:\nYouTube: AYDA – Online Almanca\nhttps://youtu.be/wExYKcWtX-g\n\n🌐 www.aydadil.com\n\nKaynak: ZDF / Terra X\nLisans: CC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0/\nDikey kurgu ve Türkçe altyazı: AYDA\n\n#Almanca #AlmancaBelgesel #Bilim #Teknoloji #HızlıTren",
-   "status": "kuyrukta",
+   "status": "bitti",
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 114
     },
     {
      "n": 2,
-     "checkedAt": "2026-12-19T13:44:01Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "bufferPostId": "6b2680b1b69b913abbc90320",
-     "dueAt": "2026-12-22T16:28:00.000Z"
+     "dueAt": "2026-12-22T16:28:00.000Z",
+     "views": 1
     }
    ],
    "lastChecked": "2026-12-19T13:44:01Z"
@@ -347,18 +348,19 @@
    "link": "https://www.instagram.com/reel/Dg7xnecgLB_/",
    "headline": "Birine önemli bir şey söylemek istiyorsun ama bir türlü konuya giremiy",
    "text": "Birine önemli bir şey söylemek istiyorsun ama bir türlü konuya giremiyorsun… Üstelik Almanca konuşman gerekiyor! 😂🇩🇪\n\nGünlük hayatta kullanabileceğin iki güzel ifade:\n\n🔹 Sag's ihm! – Ona söyle!\n🔹 Kann ich mal mit dir sprechen? – Seninle biraz konuşabilir miyim?\n\nAlmancayı sadece ezberleyerek değil, gerçek diyalogları dinleyerek ve bağlam içinde öğrenerek geliştir!\n\n🎬 Dizinin tamamı YouTube kanalımızda:\nAYDA – Online Almanca\nhttps://youtu.be/ajx81MG4wXQ\n\n🌐 www.aydadil.com\n\n#Almanca #AlmancaÖğreniyorum #AlmancaDizi #GünlükAlmanca #AlmancaKonuşma",
-   "status": "kuyrukta",
+   "status": "bitti",
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 0
     },
     {
      "n": 2,
-     "checkedAt": "2026-12-19T13:44:01Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "bufferPostId": "6b2682247424fca923dd25b2",
-     "dueAt": "2026-12-23T15:28:00.000Z"
+     "dueAt": "2026-12-23T15:28:00.000Z",
+     "views": 1
     }
    ],
    "lastChecked": "2026-12-19T13:44:01Z"
@@ -373,7 +375,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 142
     },
     {
@@ -395,8 +397,8 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
-     "views": 230
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 231
     },
     {
      "n": 2,
@@ -417,7 +419,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 119
     },
     {
@@ -439,7 +441,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 122
     },
     {
@@ -461,7 +463,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 149
     },
     {
@@ -483,7 +485,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 138
     },
     {
@@ -505,7 +507,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 133
     },
     {
@@ -527,7 +529,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 128
     },
     {
@@ -549,7 +551,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 114
     },
     {
@@ -571,7 +573,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 121
     },
     {
@@ -593,7 +595,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 124
     },
     {
@@ -615,7 +617,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 122
     },
     {
@@ -637,8 +639,8 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
-     "views": 196
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 201
     },
     {
      "n": 2,
@@ -659,7 +661,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 132
     },
     {
@@ -681,7 +683,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 126
     },
     {
@@ -703,7 +705,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 107
     },
     {
@@ -725,7 +727,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 136
     },
     {
@@ -747,7 +749,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 136
     },
     {
@@ -769,7 +771,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 148
     },
     {
@@ -791,7 +793,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 118
     },
     {
@@ -813,7 +815,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 115
     },
     {
@@ -835,7 +837,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 176
     },
     {
@@ -857,7 +859,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 1
     },
     {
@@ -879,7 +881,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 151
     },
     {
@@ -901,7 +903,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 145
     },
     {
@@ -923,7 +925,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 121
     },
     {
@@ -945,7 +947,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 112
     },
     {
@@ -967,8 +969,8 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
-     "views": 118
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 119
     },
     {
      "n": 2,
@@ -989,7 +991,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 114
     },
     {
@@ -1011,7 +1013,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 116
     },
     {
@@ -1033,7 +1035,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 121
     },
     {
@@ -1055,7 +1057,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 114
     },
     {
@@ -1077,7 +1079,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 131
     },
     {
@@ -1099,7 +1101,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 123
     },
     {
@@ -1121,7 +1123,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 112
     },
     {
@@ -1143,7 +1145,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 113
     },
     {
@@ -1165,7 +1167,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 399
     },
     {
@@ -1187,8 +1189,8 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
-     "views": 0
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 1
     },
     {
      "n": 2,
@@ -1209,7 +1211,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 0
     },
     {
@@ -1231,11 +1233,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 116
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4dab187c1e57c9f8f4d",
+     "dueAt": "2027-04-28T15:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDfvIeg4yU",
@@ -1247,11 +1255,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 0
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4da19ced2050a95cf6e",
+     "dueAt": "2027-04-29T07:56:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDfzfloflA",
@@ -1263,11 +1277,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 115
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4dbfbf01ead73f2b4e1",
+     "dueAt": "2027-05-04T16:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDf4NAOzOw",
@@ -1279,11 +1299,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 130
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4dbf3f624c49fbefb9c",
+     "dueAt": "2027-05-05T15:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDf9BtBAaI",
@@ -1295,11 +1321,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 131
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4dcf3f624c49fbefbb5",
+     "dueAt": "2027-05-06T07:56:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDgFdMp-UQ",
@@ -1311,7 +1343,7 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 795
     }
    ],
@@ -1327,11 +1359,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 119
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4dcb187c1e57c9f8f78",
+     "dueAt": "2027-05-11T16:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDgQ7CB2bx",
@@ -1343,11 +1381,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 121
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4dda67e7d5caa72fa84",
+     "dueAt": "2027-05-12T15:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDgPFMBFUp",
@@ -1359,11 +1403,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 118
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4ddfbf01ead73f2b569",
+     "dueAt": "2027-05-13T07:56:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDgZCshwuZ",
@@ -1375,11 +1425,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 129
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4def4651c6202d9a4ab",
+     "dueAt": "2027-05-18T16:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDgfwrM7ed",
@@ -1391,11 +1447,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 122
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4defbf01ead73f2b57b",
+     "dueAt": "2027-05-19T15:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDgq_GR6mN",
@@ -1407,11 +1469,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 114
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4dfcf4001168b596c01",
+     "dueAt": "2027-05-20T07:56:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDgrK6syc6",
@@ -1423,11 +1491,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 393
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4dfcf4001168b596c02",
+     "dueAt": "2027-05-25T16:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhDgvNzBn97",
@@ -1439,11 +1513,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 126
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4e0cf4001168b596c1c",
+     "dueAt": "2027-05-26T15:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-21T06:00:01Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhGFoe2xrrQ",
@@ -1451,12 +1531,12 @@
    "link": "https://www.instagram.com/reel/DhGFoe2xrrQ/",
    "headline": "Almanca gerçekten zor mu, yoksa beynin sana öyle mi söylüyor?",
    "text": "Almanca gerçekten zor mu, yoksa beynin sana öyle mi söylüyor?\n\nYeni bir dil öğrenmek gözünde büyüyor olabilir. Ama düşün: Her gün farkında olmadan yeni kelimeler öğreniyor, farklı seslere alışıyor ve yeni bilgiler ediniyorsun.\n\nPeki Almancayı neden öğrenemeyesin? 🤔\n\n💙 AYDA Dil Okulu'nda Almancayı doğru yöntemlerle, adım adım keşfet!\n\n📚 Yeni kelimeler öğren.\n🎧 Dinleme becerini geliştir.\n🗣️ Konuşma pratiği kazan.\n✍️ Öğrendiklerini pekiştir.\n\n✨ Unutma, dil öğrenmek bir zekâ yarışı değil, doğru yöntemlerle ilerleyen bir süreçtir.\n\n🚀 Almancanın zor olduğuna inanmayı bırak, öğrenmenin yolunu değiştir!\n\n📩 Almanca eğitimlerimiz hakkında detaylı bilgi almak için bizimle iletişime geç.\n\n💙 AYDA Dil Okulu | Öğrenmenin yolunu değiştir!\n\n#AYDADilOkulu #Almanca #AlmancaKursu #AlmancaEğitimi #AlmancaÖğren #DeutschLernen #DilÖğrenimi #AlmancaKonuşma #DilEğitimi",
-   "status": "kuyrukta",
+   "status": "tuttu",
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
-     "views": 489
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 579
     }
    ],
    "lastChecked": "2026-12-22T10:59:07Z"
@@ -1471,11 +1551,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 117
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4e1a67e7d5caa72fafc",
+     "dueAt": "2027-05-27T07:56:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-22T10:59:07Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhIESpiAMz9",
@@ -1487,11 +1573,17 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
-     "views": 113
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 114
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4e2fbf01ead73f2b5a0",
+     "dueAt": "2027-06-01T16:28:00.000Z"
     }
    ],
-   "lastChecked": "2026-12-22T10:59:07Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
   },
   {
    "shortcode": "DhIHjOazzQv",
@@ -1503,11 +1595,473 @@
    "attempts": [
     {
      "n": 1,
-     "checkedAt": "2026-12-22T10:59:07Z",
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 118
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4e3a67e7d5caa730091",
+     "dueAt": "2027-06-02T15:28:00.000Z"
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhILQpfAgQB",
+   "originalPostId": "6b25cb197d0c7f4f9bfb25f3",
+   "link": "https://www.instagram.com/reel/DhILQpfAgQB/",
+   "headline": "LAMBA NEREDE, ASILI!",
+   "text": "LAMBA NEREDE, ASILI!\n\nDie Lampe hängt über dem Tisch = masanın üzerinde asılı\n\nAYDA Kelime Dersi\n\n#almanca #almancaöğreniyorum #aydadil #wortschatz #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 119
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4e5a67e7d5caa7300d0",
+     "dueAt": "2027-06-03T07:56:00.000Z"
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhISBxkJRo3",
+   "originalPostId": "6b25caeb200e677762fee745",
+   "link": "https://www.instagram.com/reel/DhISBxkJRo3/",
+   "headline": "IM = IN DEM!",
+   "text": "IM = IN DEM!\n\nim Schrank = dolabın içinde\n\nAYDA Kelime Dersi\n\n#almanca #almancaöğreniyorum #aydadil #wortschatz #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 116
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4e7f3f624c49fbf0ced",
+     "dueAt": "2027-06-08T16:28:00.000Z"
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhIVTjpuaEH",
+   "originalPostId": "6b25cad52faf6ff3bd97a8e4",
+   "link": "https://www.instagram.com/reel/DhIVTjpuaEH/",
+   "headline": "ZUM MI, ZUR MI?",
+   "text": "ZUM MI, ZUR MI?\n\nBahnhof → zum · Kirche → zur\n\nAYDA Kelime Dersi\n\n#almanca #almancaöğreniyorum #aydadil #wortschatz #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 130
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4e9b187c1e57c9f9aaa",
+     "dueAt": "2027-06-09T15:28:00.000Z"
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhIY52AofSi",
+   "originalPostId": "6b25cabdd823a3e01063fe5f",
+   "link": "https://www.instagram.com/reel/DhIY52AofSi/",
+   "headline": "GIFT = HEDİYE DEĞİL!",
+   "text": "GIFT = HEDİYE DEĞİL!\n\nGift = zehir (İngilizce gift değil)\n\nAYDA Kelime Dersi\n\n#almanca #almancaöğreniyorum #aydadil #wortschatz #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 136
+    },
+    {
+     "n": 2,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "bufferPostId": "6b2cb4ebcf4001168b598406",
+     "dueAt": "2027-06-10T07:56:00.000Z"
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhIcO1VND-q",
+   "originalPostId": "6b25c9d45bae8586b370dd92",
+   "link": "https://www.instagram.com/reel/DhIcO1VND-q/",
+   "headline": "TAVUK MU, KÖPEK Mİ?!",
+   "text": "TAVUK MU, KÖPEK Mİ?!\n\nHuhn = tavuk · Hund = köpek\n\nAYDA Kelime Dersi\n\n#almanca #almancaöğreniyorum #aydadil #wortschatz #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 133
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhIp6ZCBYXC",
+   "originalPostId": "6b25c979466cfd0e86a4cdce",
+   "link": "https://www.instagram.com/reel/DhIp6ZCBYXC/",
+   "headline": "MEKTUP GELDİ, OKUYAMIYOR!",
+   "text": "MEKTUP GELDİ, OKUYAMIYOR!\n\nLass mich arbeiten = bırak da çalışayım\n\nAYDA Kino\n\n#almanca #almancaöğreniyorum #aydadil #film #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 123
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhItl3CTecQ",
+   "originalPostId": "6b25c9618673e6a3c936f62e",
+   "link": "https://www.instagram.com/reel/DhItl3CTecQ/",
+   "headline": "MİSAFİR Mİ, RAKİP Mİ?!",
+   "text": "MİSAFİR Mİ, RAKİP Mİ?!\n\nHast du kein Benehmen? = hiç terbiyen yok mu?\n\nAYDA Kino\n\n#almanca #almancaöğreniyorum #aydadil #film #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 137
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhI0jmeBDt8",
+   "originalPostId": "6b25c934200e677762fedc92",
+   "link": "https://www.instagram.com/reel/DhI0jmeBDt8/",
+   "headline": "MEKTUP GELDİ, OKUYAMIYOR!",
+   "text": "MEKTUP GELDİ, OKUYAMIYOR!\n\ndie Behörde = resmî daire\n\nAYDA Kino\n\n#almanca #almancaöğreniyorum #aydadil #film #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 124
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhI7Z7vNINJ",
+   "originalPostId": "6b25c90535e77d32bb192458",
+   "link": "https://www.instagram.com/reel/DhI7Z7vNINJ/",
+   "headline": "KİM GELİRSE, MİSAFİRDİR!",
+   "text": "KİM GELİRSE, MİSAFİRDİR!\n\nOb er schwarz, grün, gelb ist - das spielt keine Rolle\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 127
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhI-nElz0t6",
+   "originalPostId": "6b25c84a2cd474a1e8449145",
+   "link": "https://www.instagram.com/reel/DhI-nElz0t6/",
+   "headline": "SABAH 5'TE HOROZ BAŞLIYOR!",
+   "text": "SABAH 5'TE HOROZ BAŞLIYOR!\n\nMan lässt mich nicht alleine = beni yalnız bırakmıyorlar\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 113
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhJCLSpCbeY",
+   "originalPostId": "6b25c8335b2de5d576952ec2",
+   "link": "https://www.instagram.com/reel/DhJCLSpCbeY/",
+   "headline": "GELENE KAHVE!",
+   "text": "GELENE KAHVE!\n\nMan findet immer jemanden = hep birini bulursun\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 117
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhJFhwwBjB0",
+   "originalPostId": "6b25c81c6028ac8ea1f176e3",
+   "link": "https://www.instagram.com/reel/DhJFhwwBjB0/",
+   "headline": "O SANATÇI MIYDI? DAHA 16'YAŞINDAYDIM!",
+   "text": "O SANATÇI MIYDI? DAHA 16'YAŞINDAYDIM!\n\nUnterm Künstler habe ich mir was anderes vorgestellt\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 122
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhKsWtEvPbQ",
+   "originalPostId": "6b25c7ef32ffd789cb856490",
+   "link": "https://www.instagram.com/reel/DhKsWtEvPbQ/",
+   "headline": "HER MOTİFİ ELLE BASIYORDU!",
+   "text": "HER MOTİFİ ELLE BASIYORDU!\n\nOtto Pankok zeigte mir, wie das Bild entsteht\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 117
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhKwBVxAJv3",
+   "originalPostId": "6b25c7d85bae8586b370c902",
+   "link": "https://www.instagram.com/reel/DhKwBVxAJv3/",
+   "headline": "KIŞIN ODUN, YAZIN NE?",
+   "text": "KIŞIN ODUN, YAZIN NE?\n\nKohlezeichnungen hat er immer draußen gemacht\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 112
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhKzTnzBq9A",
+   "originalPostId": "6b25c7c145b2a10cb81b2531",
+   "link": "https://www.instagram.com/reel/DhKzTnzBq9A/",
+   "headline": "SİRK NEREDE, HAYVANLAR NEREDE?",
+   "text": "SİRK NEREDE, HAYVANLAR NEREDE?\n\nMenagerien mit Tiervorführungen = hayvanlı çadırlar\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 119
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhK92wZJgmV",
+   "originalPostId": "6b25c77d783eaa88f0d40c06",
+   "link": "https://www.instagram.com/reel/DhK92wZJgmV/",
+   "headline": "ŞİFALI SU, EVİNE GÖTÜR!",
+   "text": "ŞİFALI SU, EVİNE GÖTÜR!\n\nDiese Gebräuche haben sich bis heute gehalten\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 119
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLEsw1BnlN",
+   "originalPostId": "6b25c6d8200e677762feceeb",
+   "link": "https://www.instagram.com/reel/DhLEsw1BnlN/",
+   "headline": "HAMUR YOĞURMAK AĞIR İŞ!",
+   "text": "HAMUR YOĞURMAK AĞIR İŞ!\n\nSchwerstarbeit = ağır iş\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 139
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLH4g5NZGR",
+   "originalPostId": "6b25c6d3fd4b2978790387c6",
+   "link": "https://www.instagram.com/reel/DhLH4g5NZGR/",
+   "headline": "HAMUR YOĞURMAK AĞIR İŞ!",
+   "text": "HAMUR YOĞURMAK AĞIR İŞ!\n\nSchwerstarbeit = ağır iş\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 0
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLLof7xmkf",
+   "originalPostId": "6b25c6bd657a5a75b7a01cba",
+   "link": "https://www.instagram.com/reel/DhLLof7xmkf/",
+   "headline": "SADECE YETİM ÇOCUKLAR!",
+   "text": "SADECE YETİM ÇOCUKLAR!\n\nSeit 1959 = 1959'dan beri\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 128
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLO1lIzUmn",
+   "originalPostId": "6b25c6a6783eaa88f0d40586",
+   "link": "https://www.instagram.com/reel/DhLO1lIzUmn/",
+   "headline": "RAF YERDE DEĞİL, TAVANDA!",
+   "text": "RAF YERDE DEĞİL, TAVANDA!\n\nMäuse können nicht hinauf = fareler çıkamaz\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 138
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLSllMI1_f",
+   "originalPostId": "6b25c68f2faf6ff3bd9785ca",
+   "link": "https://www.instagram.com/reel/DhLSllMI1_f/",
+   "headline": "GÖZ HASTALIĞINA İYİ GELİYOR MU?",
+   "text": "GÖZ HASTALIĞINA İYİ GELİYOR MU?\n\nim Glauben, dass es heilen könne = iyileştirdiğine inanılarak\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
      "views": 118
     }
    ],
-   "lastChecked": "2026-12-22T10:59:07Z"
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLZiVYBlJs",
+   "originalPostId": "6b25c6616028ac8ea1f16ad8",
+   "link": "https://www.instagram.com/reel/DhLZiVYBlJs/",
+   "headline": "RESSAM ÖZGÜR ÇİZSİN, KARISI NE YAPTI?",
+   "text": "RESSAM ÖZGÜR ÇİZSİN, KARISI NE YAPTI?\n\nHulda schuf ihm die Freiheit = özgürlüğü ona o sağladı\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 109
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLci0PPMZE",
+   "originalPostId": "6b25c64a466cfd0e86a4b0cf",
+   "link": "https://www.instagram.com/reel/DhLci0PPMZE/",
+   "headline": "EVA KAZA GEÇİRDİ, PEKİ BAKICI?",
+   "text": "EVA KAZA GEÇİRDİ, PEKİ BAKICI?\n\nSie ist schwer verunglückt = ağır kaza geçirdi\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 111
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLgSy4hMQr",
+   "originalPostId": "6b25c6334e9ac0377cdf5a65",
+   "link": "https://www.instagram.com/reel/DhLgSy4hMQr/",
+   "headline": "HER AİLENİN EKMEK MÜHRÜ VAR!",
+   "text": "HER AİLENİN EKMEK MÜHRÜ VAR!\n\nDas Zeichen ist erblich = işaret aileden miras\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 133
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLjfMNvDTA",
+   "originalPostId": "6b25c61d2faf6ff3bd978306",
+   "link": "https://www.instagram.com/reel/DhLjfMNvDTA/",
+   "headline": "FIRIN HİÇ SÖNMEDİ, GÜNDE 24 SAAT!",
+   "text": "FIRIN HİÇ SÖNMEDİ, GÜNDE 24 SAAT!\n\nrund um die Uhr = 24 saat\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 146
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLnFxzIRGn",
+   "originalPostId": "6b25c5a6657a5a75b7a014bc",
+   "link": "https://www.instagram.com/reel/DhLnFxzIRGn/",
+   "headline": "FIRIN SICAK MI? KOLUNU SOK!",
+   "text": "FIRIN SICAK MI? KOLUNU SOK!\n\n3 saniye dayanıyorsa ekmek hazır\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 136
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
+  },
+  {
+   "shortcode": "DhLqRWaRtPy",
+   "originalPostId": "6b25c5908673e6a3c936cf7e",
+   "link": "https://www.instagram.com/reel/DhLqRWaRtPy/",
+   "headline": "YALNIZ KALAN KAZ VE 'TJA'",
+   "text": "YALNIZ KALAN KAZ VE 'TJA'\n\ntja = 'işte öyle' - kazlar da eşine böyle seslenir\n\nAYDA TV · Belgesel\n\n#almanca #almancaöğreniyorum #aydadil #belgesel #deutschlernen",
+   "status": "kuyrukta",
+   "attempts": [
+    {
+     "n": 1,
+     "checkedAt": "2026-12-24T06:00:01Z",
+     "views": 125
+    }
+   ],
+   "lastChecked": "2026-12-24T06:00:01Z"
   }
  ]
 }
