@@ -1,26 +1,25 @@
 # -*- coding: utf-8 -*-
-"""Uctan uca QC raporu: Buffer, kayit defteri, panel verisi, ritim."""
+"""Uctan uca QC: Buffer, panel verisi, analiz toplamlari, uydurma alan kontrolu."""
 
+import json
 import sys
 from collections import Counter
-from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from buffer_dongu import (  # noqa: E402
     BASE_DIR,
-    LEDGER_PATH,
     LOCAL_TZ,
     PANEL_DATA_PATH,
     Buffer,
     from_iso,
     load_json,
     load_key,
-    metric,
     to_iso,
     utcnow,
 )
+from new_batch import STATE_PATH  # noqa: E402
 
 
 def main() -> int:
@@ -28,75 +27,107 @@ def main() -> int:
     org, channel = buf.org_and_channel()
     sent = buf.sent_posts(org["id"], channel["id"])
     scheduled = buf.scheduled_posts(org["id"], channel["id"])
-    ledger = load_json(LEDGER_PATH, None)
-    panel = load_json(PANEL_DATA_PATH, None)
+    state = load_json(STATE_PATH, {"planned": []})
+    ledger = load_json(BASE_DIR / "data" / "trial_ledger.json", {"items": []})
+    panel = load_json(PANEL_DATA_PATH, {})
+    a = panel.get("analysis", {})
+    items = panel.get("items", [])
 
-    tracked_ids = {
-        a["bufferPostId"]
-        for it in (ledger or {}).get("items", [])
-        for a in it["attempts"]
-        if a.get("bufferPostId")
+    old_ids = {
+        x["bufferPostId"]
+        for it in ledger["items"]
+        for x in it["attempts"]
+        if x.get("bufferPostId")
     }
-    trial_sched = [p for p in scheduled if p["id"] in tracked_ids]
-    by_day, by_time = Counter(), Counter()
-    for p in trial_sched:
+    new_ids = {p["bufferPostId"] for p in state["planned"]}
+    sched_ids = {p["id"] for p in scheduled}
+    old_in_queue = len(sched_ids & old_ids)
+    new_in_queue = len(sched_ids & new_ids)
+
+    by_day = Counter()
+    off_slot = 0
+    for p in scheduled:
         d = p.get("dueAt")
         if not d:
             continue
         dt = from_iso(d).astimezone(LOCAL_TZ)
         by_day[dt.date().isoformat()] += 1
-        by_time[dt.strftime("%H:%M")] += 1
-    expected_times = [
-        (datetime(2000, 1, 1, 12, 0) + timedelta(minutes=30 * i)).strftime("%H:%M")
-        for i in range(20)
-    ]
-    off_schedule = [
-        p
-        for p in trial_sched
-        if p.get("dueAt")
-        and from_iso(p["dueAt"]).astimezone(LOCAL_TZ).strftime("%H:%M")
-        not in expected_times
-    ]
+        mins = dt.hour * 60 + dt.minute
+        if not (720 <= mins <= 1290 and mins % 30 == 0):
+            off_slot += 1
 
-    ledger_status = Counter(it["status"] for it in (ledger or {}).get("items", []))
-    attempts = Counter(len(it["attempts"]) for it in (ledger or {}).get("items", []))
-    panel_status = (panel or {}).get("summary", {})
-
-    over_threshold = []
-    for it in (ledger or {}).get("items", []):
-        if it["status"] == "tuttu":
-            continue
-        for a in it["attempts"]:
-            pid = a.get("bufferPostId")
-            if pid:
-                p = next((n for n in sent if n["id"] == pid), None)
-                if p and (metric(p, "views") or 0) >= ledger["settings"]["maxViews"]:
-                    over_threshold.append((it["headline"][:40], metric(p, "views")))
+    pub = [i for i in items if i["status"] in ("tuttu", "bitti")]
+    held = [i for i in items if i["status"] == "tuttu"]
+    summary = panel.get("summary", {})
+    matrix_sum = sum(
+        c["published"] for row in a.get("matrix", {}).values() for c in row.values()
+    )
+    format_sum = sum(s["published"] for s in a.get("byFormat", {}).values())
+    audience_sum = sum(s["published"] for s in a.get("byAudience", {}).values())
+    hook_sum = sum(s["published"] for s in a.get("hookTotals", {}).values())
+    emoji_sum = sum(s["published"] for s in a.get("emojiImpact", {}).values())
+    series_sum = sum(s["published"] for s in a.get("bySeries", {}).values())
+    held_ok = all((i.get("views") or 0) >= a.get("threshold", 500) for i in held)
+    no_fabrication = all(
+        i.get("sozKaniti") is None or isinstance(i["sozKaniti"], str) for i in items
+    )
+    link_ids = {
+        (i.get("externalLink") or "").rstrip("/").split("/")[-1]
+        for i in items
+        if i.get("externalLink")
+    }
+    sent_reel_links = {
+        (p.get("externalLink") or "").rstrip("/").split("/")[-1]
+        for p in sent
+        if "/reel/" in (p.get("externalLink") or "")
+        or "/p/" in (p.get("externalLink") or "")
+    }
+    coverage = len(link_ids & sent_reel_links)
 
     print("=== QC RAPORU", to_iso(utcnow()), "===")
     print(
-        f"Buffer: sent={len(sent)} scheduled={len(scheduled)} | tracked scheduled trial={len(trial_sched)}"
+        f"Buffer: sent={len(sent)} scheduled={len(scheduled)} | yeni kuyruk={new_in_queue}, eski={old_in_queue}, ritim disi={off_slot}"
     )
     print(
-        f"Kanal: {channel.get('displayName')} ({channel.get('service')}), paused={channel.get('isQueuePaused')}"
-    )
-    print(f"Ayarlar: {ledger['settings']}")
-    print(f"Panel cadence: {(panel or {}).get('cadence')}")
-    print(
-        f"Ledger: toplam={len((ledger or {}).get('items', []))} durum={dict(ledger_status)} deneme_sayisi={dict(attempts)}"
-    )
-    print(f"Panel summary: {panel_status}")
-    print(f"Gunluk dagilim: {dict(sorted(by_day.items()))}")
-    print(f"Saat dagilimi: {dict(sorted(by_time.items()))}")
-    print(f"Ritim disi (12:00-21:30/30dk) post: {len(off_schedule)}")
-    for p in off_schedule[:10]:
-        print("   ", p["id"], p.get("dueAt"))
-    print(
-        f"Esik ustu ama tuttu isaretlenmemis: {len(over_threshold)}", over_threshold[:5]
+        f"Panel: toplam={summary.get('total')} kuyrukta={summary.get('kuyrukta')} tuttu={summary.get('tuttu')} bitti={summary.get('bitti')} ort={summary.get('avgViews')}"
     )
     print(
-        f"Ledger/Panel esit: {len((ledger or {}).get('items', [])) == panel_status.get('total')}"
+        f"Yayinlanan: {len(pub)} | toplam kontrol: matrix={matrix_sum} format={format_sum} audience={audience_sum} hook={hook_sum} emoji={emoji_sum} series={series_sum}"
     )
+    print(
+        f"Tutan esik kontrolu (>=500): {held_ok} | uydurma alan kontrolu: {no_fabrication}"
+    )
+    print(f"Kapsama (reel+post): {coverage}/{len(sent_reel_links)} | story hariç")
+    print(
+        "Audience:",
+        {
+            k: (v["published"], v["held"], v["avgViews"])
+            for k, v in a.get("byAudience", {}).items()
+        },
+    )
+    print(
+        "Format:",
+        {
+            k: (v["published"], v["held"], v["avgViews"])
+            for k, v in a.get("byFormat", {}).items()
+        },
+    )
+    print(
+        "Emoji:",
+        {
+            k: (v["published"], v["held"], v["avgViews"])
+            for k, v in a.get("emojiImpact", {}).items()
+        },
+    )
+    print(
+        "Top20:",
+        len(a.get("top20", [])),
+        "| HeldVideos:",
+        len(a.get("heldVideos", [])),
+        "| Arsiv:",
+        panel.get("archive", {}).get("total"),
+    )
+    print("Oneri:", (a.get("recommendation") or "")[:220])
     return 0
 
 
