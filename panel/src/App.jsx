@@ -4,7 +4,7 @@ const STATUS_META = {
   kuyrukta: { label: 'Kuyrukta', tone: 'blue' },
   tuttu: { label: 'Tutan', tone: 'green' },
   bitti: { label: 'Bitti', tone: 'gray' },
-  birakildi: { label: 'Bırakıldı', tone: 'yellow' },
+  birakildi: { label: 'Kapatıldı', tone: 'yellow' },
 }
 
 const STATUS_KEYS = ['kuyrukta', 'tuttu', 'bitti', 'birakildi']
@@ -18,11 +18,10 @@ const SUMMARY_CARDS = [
 ]
 
 const SORT_OPTIONS = [
-  { value: 'default', label: 'Önerilen sıra' },
-  { value: 'firstViews', label: 'İlk izlenme · çoktan aza' },
-  { value: 'lastViews', label: 'Son izlenme · çoktan aza' },
+  { value: 'default', label: 'Kuyruk sırası' },
+  { value: 'views', label: 'İzlenme · çoktan aza' },
   { value: 'dueAt', label: 'Kuyruk tarihi · yakından uzağa' },
-  { value: 'lastChecked', label: 'Son kontrol · yeniden eskiye' },
+  { value: 'sentAt', label: 'Yayın tarihi · yeniden eskiye' },
 ]
 
 const numberFormatter = new Intl.NumberFormat('tr-TR')
@@ -118,17 +117,14 @@ function sortItems(items, sortKey) {
   const sorted = [...items]
 
   sorted.sort((a, b) => {
-    if (sortKey === 'firstViews') {
-      return compareNullable(asFiniteNumber(a.firstViews), asFiniteNumber(b.firstViews), 'desc')
-    }
-    if (sortKey === 'lastViews') {
-      return compareNullable(asFiniteNumber(a.lastViews), asFiniteNumber(b.lastViews), 'desc')
+    if (sortKey === 'views') {
+      return compareNullable(asFiniteNumber(a.views), asFiniteNumber(b.views), 'desc')
     }
     if (sortKey === 'dueAt') {
       return compareNullable(asTimestamp(a.dueAt), asTimestamp(b.dueAt), 'asc')
     }
-    if (sortKey === 'lastChecked') {
-      return compareNullable(asTimestamp(a.lastChecked), asTimestamp(b.lastChecked), 'desc')
+    if (sortKey === 'sentAt') {
+      return compareNullable(asTimestamp(a.sentAt), asTimestamp(b.sentAt), 'desc')
     }
     return 0
   })
@@ -273,40 +269,35 @@ function CompareRow({ label, value, scale, tone }) {
 }
 
 function ComparisonCard({ items }) {
-  const attemptItems = items.filter((item) => (asFiniteNumber(item.attemptCount) ?? 0) >= 2)
-  const firstAverage = average(
-    attemptItems.map((item) => asFiniteNumber(item.firstViews)).filter((value) => value !== null),
+  const published = items.filter((item) => asFiniteNumber(item.views) !== null)
+  const avgViews = average(
+    published.map((item) => asFiniteNumber(item.views)).filter((value) => value !== null),
   )
-  const lastAverage = average(
-    attemptItems.map((item) => asFiniteNumber(item.lastViews)).filter((value) => value !== null),
-  )
-  const hasComparison = firstAverage !== null || lastAverage !== null
-  const scale = Math.max(firstAverage ?? 0, lastAverage ?? 0, 1)
 
   return (
     <section className="comparison-card" aria-labelledby="comparison-title">
       <div className="section-heading">
         <div>
-          <p className="section-kicker">2+ deneme</p>
-          <h2 id="comparison-title">Deneme karşılaştırması</h2>
-          <p className="section-description">İlk ve son denemedeki ortalama izlenme.</p>
+          <p className="section-kicker">Yayınlananlar</p>
+          <h2 id="comparison-title">İzlenme ortalaması</h2>
+          <p className="section-description">Yeni içeriklerin ortalama izlenmesi (eşik: 500).</p>
         </div>
-        <span className="sample-pill">{attemptItems.length} video</span>
+        <span className="sample-pill">{published.length} video</span>
       </div>
 
-      {hasComparison ? (
+      {avgViews !== null ? (
         <div className="comparison-bars">
-          <CompareRow label="İlk deneme" value={firstAverage} scale={scale} tone="first" />
-          <CompareRow label="Son deneme" value={lastAverage} scale={scale} tone="last" />
+          <CompareRow label="Ortalama izlenme" value={avgViews} scale={Math.max(avgViews, 500)} tone="first" />
+          <CompareRow label="Tutma eşiği" value={500} scale={Math.max(avgViews, 500)} tone="last" />
         </div>
       ) : (
         <p className="comparison-empty">
-          En az iki kez denenmiş videoların izlenme verisi henüz yok.
+          Henüz yayınlanan yeni içerik izlenme verisi yok.
         </p>
       )}
 
       <p className="comparison-note">
-        Ortalamalar, iki veya daha fazla denemesi olan videolardan hesaplanır.
+        Eski tekrar-deneme döngüsü, Instagram benzer içerik erişim kısıtı nedeniyle kapatıldı.
       </p>
     </section>
   )
@@ -454,13 +445,13 @@ export default function App() {
               <span className="brand-mark" aria-hidden="true">
                 A
               </span>
-              <span className="eyebrow">AYDA · İçerik operasyonu</span>
+              <span className="eyebrow">AYDA · Yeni içerik akışı</span>
             </div>
             <h1>
-              AYDA <span>Deneme Döngüsü</span>
+              AYDA <span>Yeni İçerik Kuyruğu</span>
             </h1>
             <p className="subtitle">
-              Her Reel'in ilk denemesi, ikinci şansı ve kuyruk tarihi tek ekranda.
+              Yeni üretilen Reel'ler, günlük ritim ve her videonun güncel durumu tek ekranda.
             </p>
           </div>
 
@@ -591,20 +582,16 @@ export default function App() {
               ) : (
                 <div className="table-scroll">
                   <table className="data-table">
-                    <caption className="sr-only">Deneme kayıtları</caption>
+                    <caption className="sr-only">Yeni içerik kayıtları</caption>
                     <thead>
                       <tr>
                         <th scope="col">Başlık</th>
                         <th scope="col" className="cell-number">
-                          İlk izlenme
+                          İzlenme
                         </th>
-                        <th scope="col" className="cell-number">
-                          Son izlenme
-                        </th>
-                        <th scope="col">Deneme</th>
                         <th scope="col">Durum</th>
                         <th scope="col">Kuyruk tarihi</th>
-                        <th scope="col">Son kontrol</th>
+                        <th scope="col">Yayın tarihi</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -613,31 +600,15 @@ export default function App() {
                           label: item.status || 'Bilinmiyor',
                           tone: 'gray',
                         }
-                        const attemptCount = Math.max(0, Math.round(asFiniteNumber(item.attemptCount) ?? 0))
 
                         return (
-                          <tr key={`${item.shortcode ?? item.link ?? 'item'}-${index}`}>
+                          <tr key={`${item.id ?? item.headline ?? 'item'}-${index}`}>
                             <td className="cell-title" data-label="Başlık">
-                              <a
-                                className="reel-link"
-                                href={item.link}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                title={item.headline || 'Reel'}
-                              >
-                                <span className="headline">{item.headline || 'Başlıksız Reel'}</span>
-                                <ExternalIcon />
-                              </a>
-                              {item.shortcode ? <span className="shortcode">{item.shortcode}</span> : null}
+                              <span className="headline">{item.headline || 'Başlıksız Reel'}</span>
+                              {item.id ? <span className="shortcode">{item.id}</span> : null}
                             </td>
-                            <td className="cell-number" data-label="İlk izlenme">
-                              <span className="metric">{formatViews(item.firstViews)}</span>
-                            </td>
-                            <td className="cell-number" data-label="Son izlenme">
-                              <span className="metric">{formatViews(item.lastViews)}</span>
-                            </td>
-                            <td data-label="Deneme">
-                              <AttemptMeter count={attemptCount} max={maxAttempts} />
+                            <td className="cell-number" data-label="İzlenme">
+                              <span className="metric">{formatViews(item.views)}</span>
                             </td>
                             <td data-label="Durum">
                               <span className={`badge badge--${status.tone}`}>{status.label}</span>
@@ -646,11 +617,11 @@ export default function App() {
                               <span
                                 className={`date-cell${item.status === 'kuyrukta' && item.dueAt ? ' date-cell--due' : ''}`}
                               >
-                                {formatDate(item.dueAt)}
+                                {formatDateTime(item.dueAt)}
                               </span>
                             </td>
-                            <td data-label="Son kontrol">
-                              <span className="date-cell">{formatDateTime(item.lastChecked)}</span>
+                            <td data-label="Yayın tarihi">
+                              <span className="date-cell">{formatDateTime(item.sentAt)}</span>
                             </td>
                           </tr>
                         )
@@ -664,7 +635,7 @@ export default function App() {
         )}
 
         <footer className="app-footer">
-          <span>AYDA · Deneme Döngüsü</span>
+          <span>AYDA · Yeni İçerik Akışı</span>
           <span>
             Kaynak: <code>panel_data.json</code>
           </span>

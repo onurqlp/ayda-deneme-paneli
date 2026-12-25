@@ -1,20 +1,20 @@
-# AYDA Deneme Döngüsü Paneli
+# AYDA Yeni İçerik Akışı Paneli
 
 Canlı panel: **https://ayda-deneme-paneli.vercel.app**
 
-Instagram deneme (Trial Reel) paylaşımlarını takip eden küçük bir sistem:
-
-- Tutmayan denemeleri tespit eder (son 30 gün, 3+ gün önce paylaşılmış, 1.000 altı izlenme)
-- Her videoyu **en fazla 2 kez** dener; ikinci deneme de tutmazsa bırakır
-- Canlı panelde (Vercel) durumları gösterir
+Instagram `ayda.dil` için yeni üretilen Reel'leri Trial Reel olarak günlük ritimle yayınlar.
+Eski tekrar-deneme döngüsü, Instagram'ın *"daha önce paylaştığın bir şeye benzediği için
+deneme Reels videon fazla erişim almayacak"* uyarısı nedeniyle **kapatıldı**.
 
 ## Yapı
 
 | Yol | Görev |
 |---|---|
-| `tools/buffer_dongu.py` | Günlük döngü: tarar, karar verir, 2. denemeyi kuyruğa ekler, panel verisini yazar |
-| `tools/seed_ledger.py` | Tek seferlik: kayıt defterini mevcut durumdan tohumlar |
-| `data/trial_ledger.json` | Kayıt defteri: her videonun deneme geçmişi |
+| `tools/feed_new.py` | Günlük akış: yeni videoları tarar, boş 12:00–21:30/30dk slotlara Trial Reel ekler |
+| `tools/build_panel.py` | Panel verisini Buffer'dan tazeler |
+| `tools/close_old_cycle.py` | Eski tekrar-denemeleri iptal eden geçmiş betik |
+| `data/new_batch_state.json` | 99 yeni videonun plan durumları |
+| `data/trial_ledger.json` | Eski döngünün arşivi (kapatıldı) |
 | `panel/` | Vite + React paneli (`panel_data.json` dosyasını okur) |
 
 ## Kullanım
@@ -42,7 +42,8 @@ npm run dev
 
 ## Otomasyon
 
-Günlük (her gün 09:00) OpenCode otomasyonu `buffer_dongu.py --sync` komutunu çalıştırır.
+Günlük (her gün 09:00) OpenCode otomasyonu `feed_new.py --run --sync` komutunu çalıştırır.
+Kaynak: `E:\AYDASTUDİO\07_SHORTS_SERI\TESLIM_EN_IYI` klasörüne yeni eklenen `.mp4` dosyaları.
 
 ## Bağımlılıklar
 
