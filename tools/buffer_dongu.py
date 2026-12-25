@@ -67,6 +67,7 @@ query Sent($org: OrganizationId!, $channel: ChannelId!, $after: String) {
         dueAt
         externalLink
         metrics { type value }
+        metadata { ... on InstagramPostMetadata { type trialReelGraduationStrategy } }
         assets { id mimeType }
       }
     }

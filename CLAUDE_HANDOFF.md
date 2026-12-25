@@ -1,5 +1,9 @@
 # AYDA Paneli — Claude'a Geliştirme Devri (Handoff MD)
 
+> **Düzeltme:** Aşağıdaki eski veri kesitinde “açık” etiketi, eksik metadata nedeniyle güvenilir değildi.
+> “Açık 10 kat iyi” sonucunu kullanmayın. Güncel kurallar için `docs/publishing-update.md` okuyun.
+> Yayın türü ayarı eklendi; varsayılan `deneme` korundu. Yeni video olmayan günlerde de panel yenilenir.
+
 > Tarih: 25 Aralık 2026 · Proje: `C:\Users\Pc\Documents\ayda-deneme-paneli`
 > Canlı: https://ayda-deneme-paneli.vercel.app · Repo: https://github.com/onurqlp/ayda-deneme-paneli (public)
 > Vercel proje ID: `prj_BaUkjq3ged41NhMM69L8PKmc4MT1` · Team: `team_LnJqXLiIg3couXodPZvt2qsr`

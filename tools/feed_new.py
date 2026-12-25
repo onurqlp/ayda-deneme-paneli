@@ -34,6 +34,7 @@ from buffer_dongu import (  # noqa: E402
 )
 from new_batch import CREATE_MUTATION, STATE_PATH, norm  # noqa: E402
 from plan_new_batch import INDEX, SOURCE  # noqa: E402
+from publishing import load_mode, post_input
 
 
 def main() -> int:
@@ -43,6 +44,9 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=20)
     ap.add_argument("--sync", action="store_true")
     args = ap.parse_args()
+    mode = load_mode()
+    if args.limit < 0 or args.limit > 20:
+        ap.error("--limit must be between 0 and 20")
 
     buf = Buffer(load_key())
     org, channel = buf.org_and_channel()
@@ -76,12 +80,14 @@ def main() -> int:
             day += timedelta(days=1)
         return None
 
-    planned = {norm(p["hook"]) for p in state["planned"]}
+    planned = {p["id"] for p in state["planned"]}
     rest = []
     for f in sorted(SOURCE.glob("*.mp4")):
         rec = by_id.get(f.stem, {})
         hook = rec.get("hook1") or ""
-        if norm(hook) in planned:
+        if f.stem in planned:
+            continue
+        if not hook or rec.get("karar") != "PASS":
             continue
         rest.append(
             {
@@ -104,34 +110,22 @@ def main() -> int:
             asset = buf.upload_video(Path(c["path"]), org["id"])
             r = buf.gql(
                 CREATE_MUTATION,
-                {
-                    "input": {
-                        "channelId": channel["id"],
-                        "text": c["caption"],
-                        "assets": [{"video": {"id": asset}}],
-                        "mode": "customScheduled",
-                        "dueAt": due,
-                        "schedulingType": "automatic",
-                        "metadata": {
-                            "instagram": {
-                                "type": "reel",
-                                "shouldShareToFeed": False,
-                                "trialReelGraduationStrategy": "manual",
-                            }
-                        },
-                    }
-                },
+                {"input": post_input(channel["id"], c["caption"], asset, due, mode)},
             )
             p = r.get("createPost") or {}
             if p.get("__typename") != "PostActionSuccess":
                 print("   HATA:", p)
                 continue
             state["planned"].append(
-                {**c, "dueAt": due, "bufferPostId": p["post"]["id"]}
+                {**c, "dueAt": due, "bufferPostId": p["post"]["id"], "audience": mode}
             )
             save_json(STATE_PATH, state)
-    if args.run and args.sync and batch:
-        git_sync(f"yeni icerik: {len(batch)} video planlandi ({to_iso(utcnow())})")
+    if args.run:
+        from build_panel import main as refresh_panel
+
+        refresh_panel()
+        if args.sync:
+            git_sync(f"icerik ve panel yenilendi ({to_iso(utcnow())})")
     if not args.run:
         print("[PLAN] Hicbir post olusturulmadi.")
     return 0

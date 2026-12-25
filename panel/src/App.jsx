@@ -21,6 +21,7 @@ const STATUS_META = {
   kuyrukta: { label: 'Kuyrukta', tone: 'blue' },
   tuttu: { label: 'Tutan', tone: 'green' },
   bitti: { label: 'Tutmadı', tone: 'gray' },
+  'veri-yok': { label: 'Metrik bekleniyor', tone: 'gray' },
   kapatildi: { label: 'Kapatıldı', tone: 'yellow' },
 }
 
@@ -404,6 +405,13 @@ function FlowView({
     <div className="dashboard">
       <SummaryCards summary={data?.summary} />
       <CadenceBar cadence={data?.cadence} />
+      <section className="insight-box" aria-label="Yayın ayarı ve veri kalitesi">
+        <div>
+          <p>Yeni yayın modu: <strong>{data?.settings?.audienceMode === 'acik' ? 'Herkese açık' : 'Deneme (Trial Reel)'}</strong>. Mevcut kuyruk değiştirilmez.</p>
+          <p>Yayınlanan: {formatViews(data?.summary?.published)} · İzlenmesi ölçülen: {formatViews(data?.summary?.measured)}. Eksik metrikler sıfır sayılmaz.</p>
+          <p>Yayın türü doğrulanamayan kayıtlar “bilinmiyor” gösterilir. Eski açık/deneme üstünlüğü iddiası bu belirsizlik giderilmeden kullanılamaz.</p>
+        </div>
+      </section>
 
       <section className="list-panel" aria-labelledby="list-title">
         <div className="list-toolbar">
@@ -985,7 +993,7 @@ function MatrixView({ analysis }) {
           {Object.entries(byAudience).filter(([, s]) => (s?.published ?? 0) > 0).map(([aud, stat]) => (
             <MetricTile
               key={aud}
-              label={aud === 'deneme' ? 'Deneme (tutma / ort.)' : 'Açık (tutma / ort.)'}
+              label={aud === 'deneme' ? 'Deneme (tutma / ort.)' : aud === 'acik' ? 'Açık (tutma / ort.)' : 'Bilinmiyor (tutma / ort.)'}
               value={`${formatPercent(stat?.holdRate)} · ${formatViews(stat?.avgViews)}`}
             />
           ))}

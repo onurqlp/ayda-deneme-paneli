@@ -56,7 +56,7 @@ def main() -> int:
         if not (720 <= mins <= 1290 and mins % 30 == 0):
             off_slot += 1
 
-    pub = [i for i in items if i["status"] in ("tuttu", "bitti")]
+    pub = [i for i in items if i.get("sentAt")]
     held = [i for i in items if i["status"] == "tuttu"]
     summary = panel.get("summary", {})
     matrix_sum = sum(
@@ -128,6 +128,26 @@ def main() -> int:
         panel.get("archive", {}).get("total"),
     )
     print("Oneri:", (a.get("recommendation") or "")[:220])
+    checks = [
+        all(
+            n == len(pub)
+            for n in (
+                matrix_sum,
+                format_sum,
+                audience_sum,
+                hook_sum,
+                emoji_sum,
+                series_sum,
+            )
+        ),
+        len({i["id"] for i in items}) == len(items),
+        all(i["status"] == "veri-yok" for i in pub if i["views"] is None),
+        held_ok,
+        coverage == len(sent_reel_links),
+    ]
+    print("QC assertions:", checks)
+    if not all(checks):
+        return 1
     return 0
 
 

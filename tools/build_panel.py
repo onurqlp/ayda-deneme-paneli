@@ -34,6 +34,7 @@ from buffer_dongu import (  # noqa: E402
 )
 from new_batch import STATE_PATH  # noqa: E402
 from plan_new_batch import INDEX, SOURCE  # noqa: E402
+from publishing import audience as classify_audience, load_mode
 
 THRESHOLD = 500
 HOOK_TYPES = ["soru", "kalip", "sahne-gag", "bilgi"]
@@ -110,15 +111,16 @@ def shortcode_of(link: str) -> str | None:
 
 
 def group_stats(rows: list[dict], pub_only: bool = True) -> dict:
-    pub = [i for i in rows if i["status"] in ("tuttu", "bitti")] if pub_only else rows
+    pub = [i for i in rows if i.get("sentAt")] if pub_only else rows
     held = [i for i in pub if i["status"] == "tuttu"]
     vs = [i["views"] for i in pub if i["views"] is not None]
     top = max(pub, key=lambda i: i["views"] or 0, default=None)
     return {
         "planned": len(rows),
         "published": len(pub),
+        "measured": len(vs),
         "held": len(held),
-        "holdRate": round(len(held) / len(pub), 3) if pub else None,
+        "holdRate": round(len(held) / len(vs), 3) if vs else None,
         "avgViews": round(sum(vs) / len(vs)) if vs else None,
         "topVideo": {
             "id": top["id"],
@@ -150,10 +152,8 @@ def main() -> int:
     }
 
     # Esleden deneme shortcode/baslik seti + planlanan yeni ID'ler
-    old_trial_heads = set()
     old_trial_ids = set()
     for it in ledger.get("items", []):
-        old_trial_heads.add((it.get("headline") or "").strip().lower())
         for a in it.get("attempts", []):
             if a.get("bufferPostId"):
                 old_trial_ids.add(a["bufferPostId"])
@@ -181,17 +181,7 @@ def main() -> int:
         }
 
     def audience_of(text: str, pid: str, headline: str, is_new: bool = False) -> str:
-        if is_new:
-            return "deneme"
-        t = (text or "").lower()
-        if (
-            pid in old_trial_ids
-            or (headline or "").strip().lower() in old_trial_heads
-            or "deneme reels" in t
-            or "deneme reel" in t
-        ):
-            return "deneme"
-        return "acik"
+        return classify_audience(sent_by_id.get(pid), verified_ids=old_trial_ids)
 
     def build_item(
         item_id,
@@ -248,7 +238,11 @@ def main() -> int:
         m = metrics_of(n_sent)
         views = m.get("views")
         if n_sent:
-            status = "tuttu" if (views or 0) >= THRESHOLD else "bitti"
+            status = (
+                "veri-yok"
+                if views is None
+                else ("tuttu" if views >= THRESHOLD else "bitti")
+            )
             sent_at, due, link = n_sent.get("sentAt"), None, n_sent.get("externalLink")
         elif n_sched:
             status, sent_at, due, link = "kuyrukta", None, n_sched.get("dueAt"), None
@@ -267,7 +261,9 @@ def main() -> int:
                 sent_at,
                 due,
                 link,
-                "deneme",
+                classify_audience(
+                    n_sent or n_sched, recorded=p.get("audience", "deneme")
+                ),
                 rec,
                 status,
                 "yeni",
@@ -287,13 +283,17 @@ def main() -> int:
         headline = text.strip().splitlines()[0] if text.strip() else "(aciklama yok)"
         m = metrics_of(n)
         views = m.get("views")
-        status = "tuttu" if (views or 0) >= THRESHOLD else "bitti"
+        status = (
+            "veri-yok"
+            if views is None
+            else ("tuttu" if views >= THRESHOLD else "bitti")
+        )
         audience = audience_of(text, pid, headline)
         rec = index_by_hook.get(headline.strip().lower())
         items.append(
             build_item(
                 shortcode,
-                "GECMIS-DENEME" if audience == "deneme" else "GECMIS-ACIK",
+                "GECMIS-" + audience.upper(),
                 headline,
                 text,
                 m,
@@ -309,7 +309,7 @@ def main() -> int:
 
     items.sort(key=lambda x: x["dueAt"] or x["sentAt"] or "9999")
     counts = Counter(i["status"] for i in items)
-    pub = [i for i in items if i["status"] in ("tuttu", "bitti")]
+    pub = [i for i in items if i.get("sentAt")]
     held = sorted(
         [i for i in pub if i["status"] == "tuttu"],
         key=lambda i: i["views"] or 0,
@@ -398,9 +398,10 @@ def main() -> int:
             ),
         )
         recommendation = (
-            f"Veriye göre sonraki 20 video: **{best_a}** yayın (tutma {round((by_audience[best_a]['holdRate'] or 0) * 100)}%, "
-            f"ort. {by_audience[best_a]['avgViews'] or 0}) · **{best_f}** format · **{best_h}** hook. "
-            + (insight.replace("Tutan videoların ortak öğesi:", "Ortak öğe:"))
+            f"Gözlemsel sinyal: **{best_f}** format · **{best_h}** hook. "
+            "Bu gruplar ayrı karşılaştırmalardır; birlikte başarı veya neden-sonuç kanıtı değildir. "
+            "Yayın türü belirsiz kayıtlar nedeniyle açık/deneme üstünlüğü çıkarılmamalı. "
+            "Sonraki partide benzer yayın yaşında, yeni içeriklerle küçük bir pilot yap."
         )
     else:
         recommendation = "Henüz yeterli tutan örnek yok; 500+ izlenmeler geldikçe öneri otomatik oluşur."
@@ -436,7 +437,12 @@ def main() -> int:
             "todaySent": today_sent,
             "date": today.isoformat(),
         },
-        "settings": {"threshold": THRESHOLD, "maxAttempts": 2, "oldCycleClosed": True},
+        "settings": {
+            "threshold": THRESHOLD,
+            "maxAttempts": 2,
+            "oldCycleClosed": True,
+            "audienceMode": load_mode(),
+        },
         "summary": {
             "total": len(items),
             "kuyrukta": counts["kuyrukta"],
@@ -447,6 +453,9 @@ def main() -> int:
                 sum(i["views"] for i in pub if i["views"] is not None)
                 / max(1, sum(1 for i in pub if i["views"] is not None))
             ),
+            "published": len(pub),
+            "measured": sum(i["views"] is not None for i in pub),
+            "veri-yok": counts["veri-yok"],
         },
         "analysis": {
             "threshold": THRESHOLD,
